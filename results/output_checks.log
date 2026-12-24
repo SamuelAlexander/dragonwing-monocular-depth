@@ -1,0 +1,17 @@
+1. Which way the raw output runs (Spearman inside the Eigen crop, mean over frames)
+
+prediction set           vs metres   vs 1/metres   reading
+dav2s_float_npu             -0.929        +0.929   bigger = nearer
+dav2s_w8a8_npu              -0.902        +0.902   bigger = nearer
+da3_float_npu               +0.903        -0.903   bigger = farther
+da3_w8a8_npu                +0.761        -0.761   bigger = farther
+yolo26n_float_npu           +0.854        -0.854   bigger = farther
+yolo26m_float_npu           +0.887        -0.887   bigger = farther
+
+2. Depth Anything V2-S output maximum per frame, float against w8a8 (NPU)
+
+frames: 24
+float maximum:  6.270 to 10.172, 24 distinct values
+w8a8 maximum:   4.119 to 4.802; 19 of 24 frames reach exactly 4.802
+same w8a8 file on the CPU: maximum 4.802; 18 of 24 frames reach it
+pixels at 4.802: up to 18.90% of a frame (frame 00016), 2 frames above 5%

@@ -1,0 +1,20 @@
+date,label,model,backend,threads,htp_performance_mode,input,layout,runs,invoke_mean_ms,invoke_p50_ms,invoke_p90_ms,invoke_fps,with_tensor_io_mean_ms,end_to_end_mean_ms,end_to_end_p50_ms,end_to_end_fps,first_invoke_ms,governor
+2026-12-24T03:55:17.450730+00:00,DAv2-S float 518x392 NPU,dav2s_518x392_float.tflite,htp,,default,518x392,NHWC,50,61.84,62.05,62.33,16.2,62.13,69.34,69.06,14.4,63,performance
+2026-12-24T03:45:59.852425+00:00,DAv2-S w8a8 518x392 NPU,dav2s_518x392_w8a8.tflite,htp,,default,518x392,NCHW,50,41.85,41.71,42.38,23.9,42.62,49.61,49.28,20.2,44,performance
+2026-12-24T03:55:49.392584+00:00,DAv2-S float 518x518 NPU,dav2s_518x518_float.tflite,htp,,default,518x518,NCHW,50,85.99,86.14,86.41,11.6,87.00,94.90,94.90,10.5,89,performance
+2026-12-24T03:52:57.234551+00:00,DAv2-S w8a8 518x518 NPU,dav2s_518x518_w8a8.tflite,htp,,default,518x518,NCHW,50,73.71,73.90,74.02,13.6,74.71,83.66,83.47,12.0,77,performance
+2026-12-24T03:34:10.893191+00:00,DAv2-S w8a8 518x392 CPU 8t,dav2s_518x392_w8a8.tflite,cpu,8,,518x392,NCHW,50,333.17,331.68,339.86,3.0,333.94,345.09,342.74,2.9,342,performance
+2026-12-24T03:35:49.735618+00:00,DAv2-S w8a8 518x392 CPU 1t,dav2s_518x392_w8a8.tflite,cpu,1,,518x392,NCHW,50,925.39,925.40,925.73,1.1,926.14,933.66,933.41,1.1,932,performance
+2026-12-24T03:36:22.990746+00:00,DA3-S float 518x518 NPU,da3_518x518_float.tflite,htp,,default,518x518,NCHW,50,133.36,133.57,133.97,7.5,134.40,143.30,143.27,7.0,137,performance
+2026-12-24T03:57:14.485831+00:00,DA3-S w8a8 518x518 NPU,da3_518x518_w8a8.tflite,htp,,default,518x518,NCHW,50,120.66,120.85,121.13,8.3,121.68,130.05,130.01,7.7,123,performance
+2026-12-24T03:37:57.362183+00:00,DA3-S w8a8 518x518 CPU 8t,da3_518x518_w8a8.tflite,cpu,8,,518x518,NCHW,50,558.63,555.47,568.22,1.8,559.64,564.61,564.20,1.8,569,performance
+2026-12-24T03:38:03.944444+00:00,YOLO26n-depth float 576x768 NPU,yolo26n-depth_576x768_float.tflite,htp,,default,768x576,NCHW,50,25.83,25.63,26.45,38.7,27.48,39.17,38.88,25.5,30,performance
+2026-12-24T03:47:55.289581+00:00,YOLO26n-depth w8a8 576x768 NPU,yolo26n-depth_576x768_w8a8.tflite,htp,,default,768x576,NCHW,50,9.32,9.49,9.57,107.3,10.89,22.42,22.27,44.6,13,performance
+2026-12-24T03:38:12.974829+00:00,YOLO26n-depth w8a8 576x768 CPU 8t,yolo26n-depth_576x768_w8a8.tflite,cpu,8,,768x576,NCHW,50,41.86,41.64,42.75,23.9,43.49,56.78,56.51,17.6,71,performance
+2026-12-24T03:38:43.351032+00:00,YOLO26n-depth w8a8 576x768 CPU 1t,yolo26n-depth_576x768_w8a8.tflite,cpu,1,,768x576,NCHW,50,276.08,276.06,276.19,3.6,277.68,291.11,290.74,3.4,282,performance
+2026-12-24T03:48:14.663841+00:00,YOLO26m-depth float 576x768 NPU,yolo26m-depth_576x768_float.tflite,htp,,default,768x576,NCHW,50,50.11,50.03,50.68,20.0,51.75,63.60,63.36,15.7,54,performance
+2026-12-24T03:51:31.465432+00:00,YOLO26m-depth w8a8 576x768 NPU,yolo26m-depth_576x768_w8a8.tflite,htp,,default,768x576,NCHW,50,14.51,14.45,14.86,68.9,16.14,27.70,27.46,36.1,19,performance
+2026-12-24T03:39:22.517335+00:00,YOLO26m-depth w8a8 576x768 CPU 8t,yolo26m-depth_576x768_w8a8.tflite,cpu,8,,768x576,NCHW,50,112.84,111.37,118.27,8.9,114.47,132.82,129.14,7.5,125,performance
+2026-12-24T03:58:01.396134+00:00,DAv2-S w8a8 518x392 NPU perf 1,dav2s_518x392_w8a8.tflite,htp,,1,518x392,NCHW,50,29.13,28.98,29.76,34.3,29.90,36.93,36.56,27.1,30,performance
+2026-12-24T03:54:54.653436+00:00,YOLO26n-depth w8a8 576x768 NPU perf 1,yolo26n-depth_576x768_w8a8.tflite,htp,,1,768x576,NCHW,50,5.84,5.84,5.88,171.2,7.38,18.77,18.52,53.3,10,performance
+2026-12-24T03:51:51.298239+00:00,YOLO26m-depth w8a8 576x768 NPU perf 1,yolo26m-depth_576x768_w8a8.tflite,htp,,1,768x576,NCHW,50,9.83,9.83,9.86,101.7,11.37,22.80,22.63,43.9,14,performance

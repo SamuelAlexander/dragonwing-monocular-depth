@@ -1,0 +1,18 @@
+# scripts/dump_nearness.py on test-data/room-desk.mp4, five models   (2026-12-24T03:39:42+00:00)
+# other NPU jobs ran alongside, so the invoke times here are not the benchmark's
+
+
+
+
+
+
+
+
+
+
+room-desk.mp4: 288 frames on htp
+  dav2s_518x392_float                  median invoke  45.27 ms -> results/nearness/room-desk/dav2s_518x392_float.npz
+  dav2s_518x392_w8a8                   median invoke  32.77 ms -> results/nearness/room-desk/dav2s_518x392_w8a8.npz
+  da3_518x518_float                    median invoke 133.35 ms -> results/nearness/room-desk/da3_518x518_float.npz
+  yolo26m-depth_576x768_w8a8           median invoke  15.01 ms -> results/nearness/room-desk/yolo26m-depth_576x768_w8a8.npz
+  yolo26n-depth_576x768_w8a8           median invoke   9.49 ms -> results/nearness/room-desk/yolo26n-depth_576x768_w8a8.npz

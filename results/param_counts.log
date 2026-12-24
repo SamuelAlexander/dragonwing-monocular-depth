@@ -1,0 +1,5 @@
+# constant float elements per model (scripts/param_count.py)
+dav2s_518x392_float.tflite	24573833	24.6M
+da3_518x518_float.tflite	35869051	35.9M
+yolo26n-depth_576x768_float.tflite	5165709	5.2M
+yolo26m-depth_576x768_float.tflite	22077445	22.1M

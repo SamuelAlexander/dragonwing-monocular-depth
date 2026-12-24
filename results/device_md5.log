@@ -1,0 +1,14 @@
+# Same ONNX (models/yolo26n-depth_576x768.onnx), compiled float on AI Hub for two devices, then md5   (2026-12-10, Asia/Jakarta)
+# QCS8275 (Proxy), the device of the July comparison, is no longer offered:
+#   qai_hub.client.UserError: Device(name='QCS8275 (Proxy)', os='', attributes=[]) is not available.
+# so the second device is the RB3 Gen 2.
+
+## ./venv/bin/python scripts/aihub_onnx.py --onnx models/yolo26n-depth_576x768.onnx --precision float --device "Dragonwing IQ-9075 EVK" --output-dir models/devicecheck/DragonwingIQ9075EVK
+compile job jpylmkd85 (13:06:46), Dragonwing IQ-9075 EVK
+
+## ./venv/bin/python scripts/aihub_onnx.py --onnx models/yolo26n-depth_576x768.onnx --precision float --device "Dragonwing RB3 Gen 2 Vision Kit" --output-dir models/devicecheck/RB3Gen2
+compile job j56xw9mn5 (13:11:43), Dragonwing RB3 Gen 2 Vision Kit
+
+## md5 models/devicecheck/*/*.tflite
+MD5 (models/devicecheck/DragonwingIQ9075EVK/yolo26n-depth_576x768_float.tflite) = 3f16ecb7321238885cdb633906444057
+MD5 (models/devicecheck/RB3Gen2/yolo26n-depth_576x768_float.tflite) = 3f16ecb7321238885cdb633906444057

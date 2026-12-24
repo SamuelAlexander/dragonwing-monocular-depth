@@ -1,0 +1,176 @@
+<!doctype html>
+<!-- How it works (README and Hackster), from the brand kit's templates/diagram.html (round 5,
+     1600 x 1200; adopted from brand/v2/round5/depth/diagram.html). Render: ./scripts/render_diagram.sh.
+     Numbers: 41.9 ms and 23.9 frames a second are Depth Anything V2-S w8a8's NPU invoke time
+     (results/bench_log.csv, 41.85 ms, 23.9 FPS); MATCH and DIVERGENT are
+     verify_npu.py's verdicts in results/verify_npu.log, one per model it was run on: Depth Anything
+     V2-S float (MATCH) and YOLO26n-depth w8a8 (DIVERGENT). V2-S w8a8 has not been run through it. The photos are the explainer's NYU frame
+     00016 and its nearness from the NPU (scripts/render_media.py diagram).
+     Copper in three places: the title's key words, the reader's code (verify_npu.py), the 41.9 ms. -->
+<html lang="en"><head><meta charset="utf-8"><title>How it works</title>
+<style>
+  @font-face { font-family: "Montserrat"; src: url("../../assets/fonts/Montserrat-SemiBold.ttf"); font-weight: 600; }
+  @font-face { font-family: "Montserrat"; src: url("../../assets/fonts/Montserrat-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Montserrat"; src: url("../../assets/fonts/Montserrat-ExtraBold.ttf"); font-weight: 800; }
+  :root {
+    --bg: #0D1715; --text: #F2F4EE; --text-2: #ACBEB9; --line: #314A45; --haze: #6F908A;
+    --card: #1D332E; --zone: rgba(13, 23, 21, .42); --accent: #EC8A46;
+    --alert: #F0343A; --alert-fill: #B21820; --warn: #FACA34; --ok: #4ED68C; --info: #1E9EFF;
+    --warn-tint: rgba(250, 202, 52, .14); --ok-tint: rgba(78, 214, 140, .12); --info-tint: rgba(30, 158, 255, .12);
+    --ground: url(assets/ground-low-1600x1200.png);
+    --font: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  }
+  html, body { margin: 0; background: var(--bg); }
+  .frame { position: relative; width: 1600px; height: 1200px; background: var(--bg) var(--ground) 0 0 / 1600px 1200px no-repeat;
+           overflow: hidden; color: var(--text); font-family: var(--font); font-weight: 600; font-kerning: normal; }
+  h1 { position: absolute; left: 61px; top: 46px; margin: 0; font-weight: 800; font-size: 68px; letter-spacing: -.012em; line-height: 1.1; }
+  .lede { position: absolute; left: 64px; top: 130px; margin: 0; font-size: 26px; color: var(--text-2); }
+  .key { color: var(--accent); }
+
+  /* a zone: hairline frame, light ink plate, name and sub line */
+  .zone { position: absolute; box-sizing: border-box; border: 2px solid var(--line); background: var(--zone); }
+  .zone > h2 { position: absolute; left: 18px; top: 14px; margin: 0; font-weight: 700; font-size: 28px; line-height: 1.15; white-space: nowrap; }
+  .zone > p { position: absolute; left: 18px; top: 52px; margin: 0; font-size: 19px; color: var(--text-2); white-space: nowrap; }
+
+  /* a step: one card holds its name, what it does and where it runs */
+  .card { position: absolute; box-sizing: border-box; height: 66px; padding: 0 18px; background: var(--card); border: 2px solid var(--line); }
+  .card .name { position: absolute; left: 18px; top: 7px; font-weight: 700; font-size: 28px; line-height: 1.15; white-space: nowrap; }
+  .card .what { position: absolute; left: 18px; top: 38px; font-size: 19px; line-height: 1.15; color: var(--text-2); white-space: nowrap; }
+  .card .chip { position: absolute; right: 14px; top: 12px; padding: 5px 9px 4px; background: var(--line); font-size: 14px; line-height: 1;
+                letter-spacing: .12em; text-transform: uppercase; color: var(--text); }
+  .card.mine { border-color: var(--accent); }
+  .card.mine .name { color: var(--accent); }
+  .card .tag { position: absolute; left: 14px; top: -11px; padding: 0 6px; background: var(--card); font-size: 14px; line-height: 20px;
+               letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  /* a card's state line: the rule in the state colors, Bold 22 px and up */
+  .card .rule { position: absolute; left: 18px; top: 72px; font-weight: 700; font-size: 22px; line-height: 1.15; white-space: nowrap; }
+  .rule .warn { color: var(--warn); } .rule .alert { color: var(--alert); } .rule .ok { color: var(--ok); } .rule .to { color: var(--text-2); padding: 0 10px; }
+
+  /* states */
+  .card.alert { background: var(--alert-fill); border-color: var(--alert); }
+  .card.alert .what { color: var(--text); }
+  .card.warn { background: linear-gradient(var(--warn-tint), var(--warn-tint)), var(--card); border-color: var(--warn); }
+  .card.ok { background: linear-gradient(var(--ok-tint), var(--ok-tint)), var(--card); border-color: var(--ok); }
+  .card.info { background: linear-gradient(var(--info-tint), var(--info-tint)), var(--card); border-color: var(--info); }
+  .word.warn { color: var(--warn); } .word.ok { color: var(--ok); } .word.info { color: var(--info); } .word.alert { color: var(--alert); }
+
+  /* photos: a hairline, or the frame of their state */
+  .photo { position: absolute; box-sizing: border-box; object-fit: cover; outline: 1px solid var(--line); outline-offset: -1px; }
+  .photo.alert { outline: 3px solid var(--alert); outline-offset: -3px; }
+  .photo.warn { outline: 3px solid var(--warn); outline-offset: -3px; }
+  .photo.ok { outline: 3px solid var(--ok); outline-offset: -3px; }
+
+  /* an alert at the desk: the solid red card, a crop of the object, the timer */
+  .desk { height: 102px; padding: 0; }
+  .desk img { position: absolute; left: 6px; top: 6px; width: 120px; height: 86px; object-fit: cover; }
+  .desk .name { left: 142px; top: 14px; font-size: 24px; }
+  .desk .what { left: 142px; top: 54px; font-size: 19px; }
+  .desk .t { position: absolute; right: 16px; top: 9px; font-weight: 800; font-size: 36px; line-height: 1.1;
+             font-feature-settings: "pnum" 1, "lnum" 1, "tnum" 0; }
+
+  .rail { position: absolute; writing-mode: vertical-rl; transform: rotate(180deg); font-size: 14px; line-height: 1;
+          letter-spacing: .14em; text-transform: uppercase; color: var(--info); }
+  .evk { position: absolute; height: 58px; opacity: .9; }
+  svg.wires { position: absolute; inset: 0; width: 1600px; height: 1200px; pointer-events: none; overflow: visible; }
+</style>
+<style>
+  /* this diagram's own: cards in a row, text that wraps */
+  .card.tall { height: 272px; }
+  .card.tall.src { height: 130px; }
+  .card.tall.src .what { top: 42px; }
+  .card.tall.src .chip { top: 12px; right: 14px; bottom: auto; left: auto; }
+  .card.tall .what { white-space: normal; width: 200px; top: 50px; line-height: 1.3; }
+  .card.tall .chip { top: auto; bottom: 14px; left: 18px; right: auto; }
+  .card.tall .rule { top: 108px; font-size: 22px; line-height: 1.22; }
+  .rule .model { font-weight: 600; font-size: 18px; color: var(--text-2); }
+  .card.mine.tall .name { top: 12px; } .card.mine.tall .what { top: 54px; }
+  .num { position: absolute; font-weight: 800; color: var(--accent); line-height: 1; letter-spacing: -.01em;
+         font-feature-settings: "pnum" 1, "lnum" 1, "tnum" 0; }
+  .cap { position: absolute; font-size: 19px; color: var(--text-2); white-space: nowrap; }
+</style>
+</head>
+<body><div class="frame">
+  <h1>From weights to depth <span class="key">on the NPU</span></h1>
+  <p class="lede">How a depth model gets onto the Dragonwing IQ-9075, and what one frame costs there</p>
+
+  <div class="zone" style="left:64px; top:212px; width:286px; height:380px"><h2>Your computer</h2><p>two sources</p></div>
+  <div class="card tall src" id="zoo" style="left:84px; top:300px; width:246px"><div class="name">The zoo</div>
+    <div class="what">Depth Anything V2 or V3, made ONNX on AI Hub</div><span class="chip">CPU</span></div>
+  <div class="card tall src" id="yolo" style="left:84px; top:442px; width:246px"><div class="name">YOLO26</div>
+    <div class="what">YOLO26-depth from Ultralytics, repaired by fix_onnx.py</div><span class="chip">CPU</span></div>
+
+  <div class="zone" style="left:395px; top:212px; width:548px; height:380px"><h2>Qualcomm AI Hub</h2><p>the qai_hub API, in the cloud</p></div>
+  <div class="card tall" id="quant" style="left:415px; top:300px; width:240px"><div class="name">Quantize</div>
+    <div class="what">To w8a8, calibrated on frames you choose. Float skips this step</div><span class="chip">Cloud</span></div>
+  <div class="card tall" id="compile" style="left:683px; top:300px; width:240px"><div class="name">Compile</div>
+    <div class="what">To one .tflite file for the IQ-9075. A profile job times it on a hosted IQ-9075</div><span class="chip">Cloud</span></div>
+
+  <div class="zone" style="left:988px; top:212px; width:548px; height:380px"><h2>Dragonwing IQ-9075</h2><p>LiteRT and the QNN delegate</p></div>
+  <div class="card tall mine" id="verify" style="left:1008px; top:300px; width:240px"><span class="tag">Your code</span><div class="name">verify_npu.py</div>
+    <div class="what">NPU against CPU, frame by frame</div>
+    <div class="rule"><span class="model">V2-S float</span><br><span class="ok">MATCH</span><br><span class="model">YOLO26n w8a8</span><br><span class="warn">DIVERGENT</span></div><span class="chip">CPU, NPU</span></div>
+  <div class="card tall" id="run" style="left:1276px; top:300px; width:240px"><div class="name">Run</div>
+    <div class="what">One delegate argument puts the model on the NPU: backend htp</div><span class="chip">NPU</span></div>
+
+  <div class="zone" style="left:64px; top:632px; width:1472px; height:444px"><h2>One frame</h2><p>Depth Anything V2-S, w8a8, 518 x 392</p></div>
+  <img class="photo" id="frame" src="assets/frame.jpg" alt="" style="left:84px; top:728px; width:378px; height:252px">
+  <div class="cap" style="left:84px; top:1000px">The camera frame</div>
+  <div class="num" id="ms" style="left:596px; top:796px; font-size:110px">41.9 ms</div>
+  <div class="cap" style="left:600px; top:926px; font-size:24px">on the NPU, 23.9 frames a second</div>
+  <img class="photo" id="near" src="assets/nearness.jpg" alt="" style="left:1138px; top:728px; width:378px; height:252px">
+  <div class="cap" style="left:1138px; top:1000px">Nearness: bright is near</div>
+
+  <svg class="wires" viewBox="0 0 1600 1200"></svg>
+</div>
+<script>
+// Arrows from the boxes of the elements they join. wire(from, to, kind, opts):
+//   from / to: "id:side" with side t, r, b, l (the middle of that edge) or "id:side:dx,dy" to shift it;
+//   kind: flow (azure), alert (red), key (copper), quiet (haze); opts.via: the x (for r/l starts)
+//   or y (for t/b starts) of the elbow; opts.head false: no arrowhead; opts.pts: explicit points.
+const svg = document.querySelector("svg.wires"), NS = "http://www.w3.org/2000/svg";
+const COL = { flow: "#1E9EFF", alert: "#F0343A", key: "#EC8A46", quiet: "#6F908A" };
+const frame = document.querySelector(".frame").getBoundingClientRect();
+function pt(spec) {
+  const [id, side, off] = spec.split(":"), b = document.getElementById(id).getBoundingClientRect();
+  const [dx, dy] = off ? off.split(",").map(Number) : [0, 0];
+  const x = { l: b.left, r: b.right, t: (b.left + b.right) / 2, b: (b.left + b.right) / 2 }[side] - frame.left;
+  const y = { t: b.top, b: b.bottom, l: (b.top + b.bottom) / 2, r: (b.top + b.bottom) / 2 }[side] - frame.top;
+  return [x + dx, y + dy, side];
+}
+function wire(from, to, kind = "flow", o = {}) {
+  const w = kind === "alert" || kind === "key" ? 3 : 3, c = COL[kind], gap = 3, head = 12;
+  let pts = o.pts;
+  if (!pts) {
+    const [x1, y1, s1] = pt(from), [x2, y2, s2] = pt(to);
+    if ((s1 === "r" || s1 === "l") && (s2 === "r" || s2 === "l")) {
+      const v = o.via ?? (x1 + x2) / 2;
+      pts = y1 === y2 ? [[x1, y1], [x2, y2]] : [[x1, y1], [v, y1], [v, y2], [x2, y2]];
+    } else if ((s1 === "t" || s1 === "b") && (s2 === "t" || s2 === "b")) {
+      const v = o.via ?? (y1 + y2) / 2;
+      pts = x1 === x2 ? [[x1, y1], [x2, y2]] : [[x1, y1], [x1, v], [x2, v], [x2, y2]];
+    } else if (s1 === "r" || s1 === "l") pts = [[x1, y1], [x2, y1], [x2, y2]];
+    else pts = [[x1, y1], [x1, y2], [x2, y2]];
+  }
+  const n = pts.length, [ax, ay] = pts[n - 2], [bx, by] = pts[n - 1];
+  const len = Math.hypot(bx - ax, by - ay) || 1, ux = (bx - ax) / len, uy = (by - ay) / len;
+  const tip = [bx - ux * gap, by - uy * gap], base = [tip[0] - ux * head, tip[1] - uy * head];
+  const line = pts.slice(0, n - 1).concat([o.head === false ? [bx, by] : base]);
+  const p = document.createElementNS(NS, "path");
+  p.setAttribute("d", "M" + line.map((q) => q.join(" ")).join(" L"));
+  p.setAttribute("fill", "none"); p.setAttribute("stroke", c); p.setAttribute("stroke-width", w);
+  svg.appendChild(p);
+  if (o.head !== false) {
+    const h = document.createElementNS(NS, "path"), px = -uy * head * .55, py = ux * head * .55;
+    h.setAttribute("d", `M${tip[0]} ${tip[1]} L${base[0] + px} ${base[1] + py} L${base[0] - px} ${base[1] - py} Z`);
+    h.setAttribute("fill", c);
+    svg.appendChild(h);
+  }
+}
+wire("zoo:r", "quant:l", "flow", { via: 372 });
+wire("yolo:r", "quant:l", "flow", { via: 372 });
+const steps = ["quant", "compile", "verify", "run"];
+for (let i = 0; i + 1 < steps.length; i++) wire(steps[i] + ":r", steps[i + 1] + ":l");
+wire(null, null, "flow", { pts: [[462, 854], [582, 854]] });
+wire(null, null, "flow", { pts: [[1028, 854], [1138, 854]] });
+</script>
+</body></html>

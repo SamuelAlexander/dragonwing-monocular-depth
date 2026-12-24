@@ -1,0 +1,8 @@
+# ./venv/bin/python scripts/output_range.py <models>   (2026-12-10T13:33:25+07:00)
+model                                                       dtype      min      max
+models/dav2s_518x392_w8a8.tflite                             int8    0.000    4.802
+models/dav2s_518x392_w8a8_mixedcalib.tflite                  int8    0.000    9.977
+models/yolo26n-depth_576x768_w8a8.tflite                     int8    0.000   13.087
+models/mixedcalib/yolo26n-depth_576x768_w8a8.tflite          int8    0.000   13.076
+models/yolo26m-depth_576x768_w8a8.tflite                     int8    0.000   10.616
+models/mixedcalib/yolo26m-depth_576x768_w8a8.tflite          int8    0.000   11.223

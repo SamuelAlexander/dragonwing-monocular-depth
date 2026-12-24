@@ -1,0 +1,44 @@
+# Accuracy against NYU Depth V2 ground truth
+# ./venv/bin/python scripts/score.py   (scored 2026-12-24)
+# 24 validation frames, Eigen center crop. Ground truth is clipped to Kinect's 0.5-10 m.
+# Predictions are not clipped before the nearness stretch or the alignment; only the
+# as-predicted errors in meters clip them to the same 0.5-10 m.
+# Every prediction set was produced ON the IQ-9075 by scripts/predict_frames.py (2026-07-30;
+# the w8a8mixed sets 2026-12-10);
+# the _cpu rows are the board's CPU, kept to show the backend gap on quantized graphs.
+
+METRIC ACCURACY vs NYU ground truth
+  as-predicted = straight out of the model, what the device gets
+  aligned      = oracle per-frame scale+shift fitted to the ground truth; unreachable at runtime
+model                    delta1  abs_rel    rmse    delta1* abs_rel*   rmse*
+----------------------------------------------------------------------------
+da3_float_npu                 —        —       —      0.901    0.104   0.513
+da3_w8a8_npu                  —        —       —      0.767    0.156   0.741
+dav2s_float_npu               —        —       —      0.946    0.069   0.406
+dav2s_w8a8_cpu                —        —       —      0.925    0.087   0.465
+dav2s_w8a8_npu                —        —       —      0.917    0.090   0.493
+yolo26m_float_npu         0.733    0.192   0.706      0.895    0.106   0.504
+yolo26m_w8a8_cpu          0.478    0.223   1.010      0.884    0.114   0.541
+yolo26m_w8a8_npu          0.708    0.215   0.751      0.879    0.110   0.545
+yolo26m_w8a8mixed_npu     0.670    0.232   0.774      0.872    0.112   0.549
+yolo26n_float_npu         0.644    0.238   0.770      0.829    0.133   0.619
+yolo26n_w8a8_cpu          0.479    0.274   1.068      0.723    0.176   0.790
+yolo26n_w8a8_npu          0.609    0.235   0.807      0.804    0.142   0.663
+yolo26n_w8a8mixed_npu     0.625    0.217   0.798      0.802    0.143   0.689
+
+APP-SPACE ACCURACY  (normalized nearness, what the modes consume)
+model                   spearman  mean err   slicer   flood    sonar  side ok
+-----------------------------------------------------------------------------
+da3_float_npu             0.9027    0.0868   15.3%  84.5%    5.3pp     92%
+da3_w8a8_npu              0.7562    0.1431   12.1%  76.4%   11.7pp     83%
+dav2s_float_npu           0.9294    0.0616   32.9%  89.4%    3.3pp     88%
+dav2s_w8a8_cpu            0.9098    0.0774   24.3%  85.7%    3.9pp     88%
+dav2s_w8a8_npu            0.9019    0.0802   21.7%  85.7%    4.8pp     83%
+yolo26m_float_npu         0.8874    0.0914   15.4%  83.4%    6.6pp     79%
+yolo26m_w8a8_cpu          0.8781    0.0988   13.3%  81.2%    7.5pp     79%
+yolo26m_w8a8_npu          0.8796    0.0918   16.2%  84.3%    6.2pp     79%
+yolo26m_w8a8mixed_npu     0.8761    0.0945   14.7%  83.5%    6.9pp     75%
+yolo26n_float_npu         0.8540    0.1219    9.4%  79.4%    7.5pp     71%
+yolo26n_w8a8_cpu          0.7850    0.1594    9.0%  71.6%   10.4pp     71%
+yolo26n_w8a8_npu          0.8303    0.1271   10.8%  78.9%    7.7pp     75%
+yolo26n_w8a8mixed_npu     0.8270    0.1292   11.3%  80.7%    7.8pp     75%

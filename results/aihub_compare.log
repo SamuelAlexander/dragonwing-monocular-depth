@@ -1,0 +1,13 @@
+# AI Hub farm profile vs the board, invoke time in ms
+# farm: results/aihub_profiles/<job>.json, estimated_inference_time
+# board: results/bench_log.csv, invoke_mean_ms, htp_performance_mode default and 1
+
+model                                 job     farm    board  ratio   perf 1  ratio  layers on NPU
+dav2s_518x392_w8a8              jpeyk6775    24.46    41.85  1.71x    29.13  1.19x  656 of 656
+dav2s_518x518_float             jpeyk6eo5    54.97    85.99  1.56x                  600 of 600
+dav2s_518x518_w8a8              jp06lo60p    35.05    73.71  2.10x                  655 of 655
+da3_518x518_float               jpym6oy4p    79.26   133.36  1.68x                  1053 of 1053
+da3_518x518_w8a8                jpym6o07p    62.22   120.66  1.94x                  1258 of 1258
+yolo26n-depth_576x768_w8a8      j56wn760g     5.05     9.32  1.85x     5.84  1.16x  380 of 380
+yolo26m-depth_576x768_float     jpxxylz9p    31.43    50.11  1.59x                  385 of 385
+yolo26m-depth_576x768_w8a8      jp81zeox5     8.64    14.51  1.68x     9.83  1.14x  415 of 415

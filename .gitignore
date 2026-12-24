@@ -1,0 +1,50 @@
+venv/
+venv-yolo/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# working notes, kept out of the repository
+SHOTLIST.md
+NOTES.md
+HANDOFF.md
+AGENTS.md
+CLAUDE.md
+PLAN.md
+
+# source material from an earlier comparison, kept out of the repository
+reference/
+
+# intermediates: regenerable from the scripts, and large
+*.pt
+*.onnx
+
+# raw per-frame prediction arrays, 311 MB of float32 nobody reads directly.
+# scripts/predict_frames.py regenerates them; score.py and visual.py consume them
+results/pred/
+
+# Big files ship as GitHub release assets, not in git history:
+# scripts/fetch_assets.sh downloads them into these same paths.
+models/*.tflite
+results/compare/
+test-data/*.mp4
+test-data/market-still.png
+test-data/nyu-rgb/
+test-data/nyu-gt/
+test-data/nyu-src/
+test-data/calib-mixed/
+media/
+dist/
+
+# per-frame NPU output for the media renderers, regenerable with scripts/board_media.sh
+results/nearness/
+SHA256SUMS
+test-data/*.tar.gz
+
+# 4:3 source clips for the video; regenerable with render_media.py, shipped in the release
+images/*.mp4
+models/**/*.tflite
+
+# unmarked masters the video and thumbnails are built from (scripts/brand_mark.py)
+masters/

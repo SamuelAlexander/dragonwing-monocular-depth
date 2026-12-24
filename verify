@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Checks that run without the board: every script compiles, every number the
+# README prints matches the results file it came from, every image it shows
+# exists, and the prose passes check-prose where that is installed.
+# The board side (NPU against CPU) is scripts/verify_npu.py, run on the board.
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=${PY:-./venv/bin/python}
+[[ -x $PY ]] || PY=python3
+"$PY" -m py_compile scripts/*.py && echo "ok scripts compile"
+for s in scripts/*.sh; do bash -n "$s"; done && echo "ok shell scripts parse"
+"$PY" scripts/check_numbers.py
+if command -v check-prose > /dev/null; then "$PY" "$(command -v check-prose)" README.md; fi
+if command -v check-claims > /dev/null; then "$PY" "$(command -v check-claims)" . | tail -1; fi
+if command -v check-brand > /dev/null; then check-brand --strict images media | tail -1; fi

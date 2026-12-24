@@ -1,0 +1,3 @@
+# qai-hub-models 0.59.0
+216 zoo models, 48 with external_repos, 48 of them without a shipped release-assets.yaml
+act aotgan bevdet bevfusion_det centerpoint crestereo cvt ddcolor ddrnet23_slim deepbox deeplab_xception deeplabv3_plus_mobilenet depth_anything_v3 dncnn edgetam efficientformer efficientnet_lite4 esrgan eyegaze fomm gkt gpunet grootn15 hrnet_face hrnet_pose hrnet_w48_ocr internimage lama_dilated midas mobilenet_v2 pidnet pointnet posenet_mobilenet pspnet rangenet_plus_plus real_esrgan_general_x4v3 real_esrgan_x4plus resnet34_ssd1200 salsanext sinet sixd_repnet statetransformer track_anything video_mae yolor yolov6 yolov7 zipformer

@@ -1,0 +1,14 @@
+# bench.py, YOLO26n and YOLO26m w8a8 alternated, 6 rounds, 50 timed runs each   (2026-12-24T03:43:46+00:00, IQ-9075, governor performance, SoC 47.9 C)
+round 1 yolo26n   invoke     : mean    9.44 ms  p50    9.51  p90    9.65   105.9 FPS
+round 1 yolo26m   invoke     : mean   15.20 ms  p50   15.17  p90   15.70    65.8 FPS
+round 2 yolo26n   invoke     : mean    8.92 ms  p50    8.84  p90    9.14   112.1 FPS
+round 2 yolo26m   invoke     : mean   15.18 ms  p50   15.17  p90   15.83    65.9 FPS
+round 3 yolo26n   invoke     : mean    9.34 ms  p50    9.49  p90    9.62   107.0 FPS
+round 3 yolo26m   invoke     : mean   14.52 ms  p50   14.48  p90   14.85    68.9 FPS
+round 4 yolo26n   invoke     : mean    8.89 ms  p50    8.82  p90    9.50   112.5 FPS
+round 4 yolo26m   invoke     : mean   14.44 ms  p50   14.41  p90   14.72    69.3 FPS
+round 5 yolo26n   invoke     : mean    8.95 ms  p50    8.86  p90    9.49   111.7 FPS
+round 5 yolo26m   invoke     : mean   14.47 ms  p50   14.45  p90   14.67    69.1 FPS
+round 6 yolo26n   invoke     : mean    9.08 ms  p50    9.02  p90    9.59   110.2 FPS
+round 6 yolo26m   invoke     : mean   15.07 ms  p50   15.17  p90   15.58    66.3 FPS
+SoC 49.4 C at the end

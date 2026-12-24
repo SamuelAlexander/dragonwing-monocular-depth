@@ -1,0 +1,4 @@
+# delegate option {"log_level": "error"} on the QNN TFLite delegate   (2026-12-10T07:15:25+00:00, IQ-9075)
+terminate called after throwing an instance of 'std::invalid_argument'
+  what():  stoi
+exit status: 134

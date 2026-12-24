@@ -1,0 +1,13 @@
+# DDR spill and fill per inference, as the QNN delegate prints them while it prepares each graph
+# from scripts/range_check.py --count 1 --sources test-data/road-traffic-lights.mp4, one model at a time   (2026-12-24T03:58:10+00:00, IQ-9075, QAIRT 2.46)
+model                                  spill        fill   MB (bytes / 1e6)
+dav2s_518x392_float                     22.6        25.9
+dav2s_518x392_w8a8                       0.0         0.0
+dav2s_518x518_float                     92.0       108.0
+dav2s_518x518_w8a8                       0.0         0.0
+da3_518x518_float                       50.7        66.9
+da3_518x518_w8a8                       250.1       253.5
+yolo26n-depth_576x768_float             10.8        10.8
+yolo26n-depth_576x768_w8a8               0.0         0.0
+yolo26m-depth_576x768_float             81.4       101.0
+yolo26m-depth_576x768_w8a8              22.7        22.7

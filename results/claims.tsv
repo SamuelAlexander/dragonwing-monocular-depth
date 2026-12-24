@@ -1,0 +1,187 @@
+id	claim	kind	source	match	how
+aihub-yolo26n-w8a8	5.05 ms	measured	results/aihub_compare.log	yolo26n-depth_576x768_w8a8      j56wn760g     5.05	scripts/aihub_compare.py from AI Hub profile job j56wn760g (results/aihub_profiles/j56wn760g.json)
+aihub-yolo26m-w8a8	8.64 ms	measured	results/aihub_compare.log	yolo26m-depth_576x768_w8a8      jp81zeox5     8.64	scripts/aihub_compare.py from AI Hub profile job jp81zeox5
+size-dav2s-518x518-float	98.9 MB	derived	-	-	ls -l models/dav2s_518x518_float.tflite: 98920832 bytes / 1e6; models/ is not under results/
+size-dav2s-518x392-w8a8	26.0 MB	derived	-	-	ls -l models/dav2s_518x392_w8a8.tflite: 25991536 bytes / 1e6; models/ is not under results/
+size-dav2s-518x518-w8a8	26.1 MB	derived	-	-	ls -l models/dav2s_518x518_w8a8.tflite: 26119088 bytes / 1e6; models/ is not under results/
+size-da3-518x518-float	143.7 MB	derived	-	-	ls -l models/da3_518x518_float.tflite: 143668420 bytes / 1e6; models/ is not under results/
+size-da3-518x518-w8a8	40.6 MB	derived	-	-	ls -l models/da3_518x518_w8a8.tflite: 40564536 bytes / 1e6; models/ is not under results/
+size-yolo26n-depth-576x768-float	20.7 MB	derived	-	-	ls -l models/yolo26n-depth_576x768_float.tflite: 20737024 bytes / 1e6; models/ is not under results/
+size-yolo26n-depth-576x768-w8a8	5.5 MB	derived	-	-	ls -l models/yolo26n-depth_576x768_w8a8.tflite: 5528488 bytes / 1e6; models/ is not under results/
+size-yolo26m-depth-576x768-float	88.4 MB	derived	-	-	ls -l models/yolo26m-depth_576x768_float.tflite: 88390980 bytes / 1e6; models/ is not under results/
+size-yolo26m-depth-576x768-w8a8	22.8 MB	derived	-	-	ls -l models/yolo26m-depth_576x768_w8a8.tflite: 22798856 bytes / 1e6; models/ is not under results/
+spill	50.7 MB	measured	results/ddr_spill.log	da3_518x518_float                       50.7	DDR spill the delegate prints for V3 float
+range-n-m	13.09 m	measured	results/range_check.log	13.09     92.9%	range_check.py road-traffic-lights, yolo26n-depth w8a8
+range-n-pct	92.9%	measured	results/range_check.log	13.09     92.9%	range_check.py road-traffic-lights, yolo26n-depth w8a8
+range-m-m	10.62 m	measured	results/range_check.log	10.62     99.2%	range_check.py road-traffic-lights, yolo26m-depth w8a8
+range-m-pct	99.2%	measured	results/range_check.log	10.62     99.2%	range_check.py road-traffic-lights, yolo26m-depth w8a8
+nyu-clip	10 m	config	scripts/score.py	GT_MIN, GT_MAX = 0.5, 10.0	Kinect clip used when scoring
+acc-dav2s_float_npu-slicer	32.9%	measured	results/accuracy.log	dav2s_float_npu           0.9294    0.0616   32.9%  89.4%    3.3pp     88%	slicer column, score.py
+acc-dav2s_float_npu-flood	89.4%	measured	results/accuracy.log	dav2s_float_npu           0.9294    0.0616   32.9%  89.4%    3.3pp     88%	flood column, score.py
+acc-dav2s_w8a8_npu-slicer	21.7%	measured	results/accuracy.log	dav2s_w8a8_npu            0.9019    0.0802   21.7%  85.7%    4.8pp     83%	slicer column, score.py
+acc-dav2s_w8a8_npu-flood	85.7%	measured	results/accuracy.log	dav2s_w8a8_npu            0.9019    0.0802   21.7%  85.7%    4.8pp     83%	flood column, score.py
+acc-da3_float_npu-slicer	15.3%	measured	results/accuracy.log	da3_float_npu             0.9027    0.0868   15.3%  84.5%    5.3pp     92%	slicer column, score.py
+acc-da3_float_npu-flood	84.5%	measured	results/accuracy.log	da3_float_npu             0.9027    0.0868   15.3%  84.5%    5.3pp     92%	flood column, score.py
+acc-da3_w8a8_npu-slicer	12.1%	measured	results/accuracy.log	da3_w8a8_npu              0.7562    0.1431   12.1%  76.4%   11.7pp     83%	slicer column, score.py
+acc-da3_w8a8_npu-flood	76.4%	measured	results/accuracy.log	da3_w8a8_npu              0.7562    0.1431   12.1%  76.4%   11.7pp     83%	flood column, score.py
+acc-yolo26m_float_npu-slicer	15.4%	measured	results/accuracy.log	yolo26m_float_npu         0.8874    0.0914   15.4%  83.4%    6.6pp     79%	slicer column, score.py
+acc-yolo26m_float_npu-flood	83.4%	measured	results/accuracy.log	yolo26m_float_npu         0.8874    0.0914   15.4%  83.4%    6.6pp     79%	flood column, score.py
+acc-yolo26m_w8a8_npu-slicer	16.2%	measured	results/accuracy.log	yolo26m_w8a8_npu          0.8796    0.0918   16.2%  84.3%    6.2pp     79%	slicer column, score.py
+acc-yolo26m_w8a8_npu-flood	84.3%	measured	results/accuracy.log	yolo26m_w8a8_npu          0.8796    0.0918   16.2%  84.3%    6.2pp     79%	flood column, score.py
+acc-yolo26n_float_npu-slicer	9.4%	measured	results/accuracy.log	yolo26n_float_npu         0.8540    0.1219    9.4%  79.4%    7.5pp     71%	slicer column, score.py
+acc-yolo26n_float_npu-flood	79.4%	measured	results/accuracy.log	yolo26n_float_npu         0.8540    0.1219    9.4%  79.4%    7.5pp     71%	flood column, score.py
+acc-yolo26n_w8a8_npu-slicer	10.8%	measured	results/accuracy.log	yolo26n_w8a8_npu          0.8303    0.1271   10.8%  78.9%    7.7pp     75%	slicer column, score.py
+acc-yolo26n_w8a8_npu-flood	78.9%	measured	results/accuracy.log	yolo26n_w8a8_npu          0.8303    0.1271   10.8%  78.9%    7.7pp     75%	flood column, score.py
+acc-spearman-dav2s_float_npu	0.929	measured	results/accuracy.log	dav2s_float_npu           0.9294    0.0616   32.9%  89.4%    3.3pp     88%	spearman column, score.py
+acc-spearman-dav2s_w8a8_npu	0.902	measured	results/accuracy.log	dav2s_w8a8_npu            0.9019    0.0802   21.7%  85.7%    4.8pp     83%	spearman column, score.py
+acc-spearman-da3_w8a8_npu	0.756	measured	results/accuracy.log	da3_w8a8_npu              0.7562    0.1431   12.1%  76.4%   11.7pp     83%	spearman column, score.py
+acc-spearman-yolo26m_float_npu	0.887	measured	results/accuracy.log	yolo26m_float_npu         0.8874    0.0914   15.4%  83.4%    6.6pp     79%	spearman column, score.py
+acc-spearman-yolo26m_w8a8_npu	0.880	measured	results/accuracy.log	yolo26m_w8a8_npu          0.8796    0.0918   16.2%  84.3%    6.2pp     79%	spearman column, score.py
+acc-spearman-yolo26n_float_npu	0.854	measured	results/accuracy.log	yolo26n_float_npu         0.8540    0.1219    9.4%  79.4%    7.5pp     71%	spearman column, score.py
+acc-spearman-yolo26n_w8a8_npu	0.830	measured	results/accuracy.log	yolo26n_w8a8_npu          0.8303    0.1271   10.8%  78.9%    7.7pp     75%	spearman column, score.py
+acc-spearman-dav2s_w8a8_cpu	0.910	measured	results/accuracy.log	dav2s_w8a8_cpu            0.9098    0.0774   24.3%  85.7%    3.9pp     88%	spearman column, score.py
+acc-spearman-yolo26n_w8a8_cpu	0.785	measured	results/accuracy.log	yolo26n_w8a8_cpu          0.7850    0.1594    9.0%  71.6%   10.4pp     71%	spearman column, score.py
+acc-yolo26n-delta1	0.609	measured	results/accuracy.log	yolo26n_w8a8_npu          0.609    0.235   0.807      0.804    0.142   0.663	as-predicted delta1, yolo26n_w8a8_npu
+acc-yolo26n-absrel	0.235	measured	results/accuracy.log	yolo26n_w8a8_npu          0.609    0.235   0.807      0.804    0.142   0.663	as-predicted abs_rel, yolo26n_w8a8_npu
+acc-frames	24 NYU frames	measured	results/accuracy.log	24 validation frames	accuracy.log header
+sign-da3	0.903	measured	results/output_checks.log	+0.903        -0.903	output_checks.py, da3_float_npu
+ceiling-frames	19 of the 24	measured	results/output_checks.log	19 of 24 frames reach exactly 4.802	output_checks.py
+ceiling-pct	18.90%	measured	results/output_checks.log	up to 18.90%	output_checks.py
+abs-err-50cm	50 cm	derived	results/accuracy.log	-	abs_rel 0.235 x 2 m = 0.47 m, which the README rounds to 'roughly 50 cm'
+abs-err-dist	2 m	estimate	-	-	illustrative distance picked by the author for the abs_rel example
+churn-8p1	8.1%	measured	results/temporal.log	churn  8.1%	temporal.py
+churn-23p4	23.4%	measured	results/temporal.log	churn  23.4%	temporal.py
+churn-8p6	8.6%	measured	results/temporal.log	churn  8.6%	temporal.py
+churn-32p1	32.1%	measured	results/temporal.log	churn  32.1%	temporal.py
+churn-10p6	10.6%	measured	results/temporal.log	churn  10.6%	temporal.py
+churn-20p0	20.0%	measured	results/temporal.log	churn  20.0%	temporal.py
+churn-12p8	12.8%	measured	results/temporal.log	churn  12.8%	temporal.py
+churn-39p6	39.6%	measured	results/temporal.log	churn  39.6%	temporal.py
+noise-floor	0.67	measured	results/temporal.log	0.67/255	temporal.py shared input noise floor
+churn-ratio-2p9x	2.9x	derived	results/temporal.log	-	23.4 / 8.1 = 2.89 (w8a8 churn / float churn)
+churn-ratio-3p7x	3.7x	derived	results/temporal.log	-	32.1 / 8.6 = 3.73 (w8a8 churn / float churn)
+churn-ratio-1p9x	1.9x	derived	results/temporal.log	-	20.0 / 10.6 = 1.89 (w8a8 churn / float churn)
+churn-ratio-3p1x	3.1x	derived	results/temporal.log	-	39.6 / 12.8 = 3.09 (w8a8 churn / float churn)
+bench-warmup	5 warm-up runs	config	scripts/bench.py	p.add_argument("--warmup", type=int, default=5)	bench.py default
+bench-runs	50 timed runs	config	scripts/bench.py	p.add_argument("--runs", type=int, default=50)	bench.py default; the CSV runs column is 50
+bench-cpu-threads	8 threads	measured	results/bench_log.csv	dav2s_518x392_w8a8.tflite,cpu,8,,518x392	threads column of the CPU 8t rows
+calib-night	8 night-market frames	derived	test-data/calib-mixed	-	ls test-data/calib-mixed: night00..night07.png
+calib-day	4 daylight street frames	derived	test-data/calib-mixed	-	ls test-data/calib-mixed: day00..day03.png
+est-time-total	3 hours	estimate	-	-	author's walk-through estimate, mostly cloud compile jobs
+est-time-prebuilt	30 minutes	estimate	-	-	author's estimate with prebuilt models
+size-dav2s-392-float	98.4 MB	measured	results/model_sizes.log	98.4 MB models/dav2s_518x392_float.tflite	ls -l models/*.tflite
+acc-yolo26m-w8a8-delta1	0.708	measured	results/accuracy.log	yolo26m_w8a8_npu          0.708	predict_frames.py on the board, score.py
+acc-yolo26m-w8a8-absrel	0.215	measured	results/accuracy.log	yolo26m_w8a8_npu          0.708    0.215	predict_frames.py on the board, score.py
+delta1-threshold	25%	derived	-	-	scripts/score.py counts (ratio < 1.25): 1.25 - 1 = 25%; delta1 counts pixels whose ratio to the truth is under 1.25
+onnx-corr	0.998	measured	results/onnx_export_check.log	corr 0.9983	re-export with ultralytics 8.4.231, compared on onnxruntime
+spill-yolo26m	22.7 MB	measured	results/ddr_spill.log	yolo26m-depth_576x768_w8a8              22.7	DDR spill, YOLO26m-depth w8a8
+drift-example	0.05	derived	-	-	illustration of the drift scale: 0.05 of a 0-1 nearness range
+drift-example-pct	5%	derived	-	-	0.05 x 100, the same illustration
+calib-frames	6 frames	config	scripts/calib_experiment.py	p.add_argument("--count", type=int, default=6)	frames sampled per clip
+bench-dav2-s-float-518x392-npu-invoke	61.84 ms	measured	results/bench_log.csv	61.84,62.05,62.33,16.2,62.13,69.34,69.06,14.4,63,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-dav2-s-float-518x392-npu-e2e	69.34 ms	measured	results/bench_log.csv	61.84,62.05,62.33,16.2,62.13,69.34,69.06,14.4,63,performance	end_to_end_mean_ms column
+bench-dav2-s-w8a8-518x392-npu-invoke	41.85 ms	measured	results/bench_log.csv	41.85,41.71,42.38,23.9,42.62,49.61,49.28,20.2,44,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-dav2-s-w8a8-518x392-npu-fps	23.9 frames	derived	results/bench_log.csv	-	1000 / 41.85 = 23.9 frames a second at the invoke mean (the how-it-works diagram)
+bench-dav2-s-w8a8-518x392-npu-e2e	49.61 ms	measured	results/bench_log.csv	41.85,41.71,42.38,23.9,42.62,49.61,49.28,20.2,44,performance	end_to_end_mean_ms column
+bench-dav2-s-float-518x518-npu-invoke	85.99 ms	measured	results/bench_log.csv	85.99,86.14,86.41,11.6,87.00,94.90,94.90,10.5,89,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-dav2-s-float-518x518-npu-e2e	94.90 ms	measured	results/bench_log.csv	85.99,86.14,86.41,11.6,87.00,94.90,94.90,10.5,89,performance	end_to_end_mean_ms column
+bench-dav2-s-w8a8-518x518-npu-invoke	73.71 ms	measured	results/bench_log.csv	73.71,73.90,74.02,13.6,74.71,83.66,83.47,12.0,77,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-dav2-s-w8a8-518x518-npu-e2e	83.66 ms	measured	results/bench_log.csv	73.71,73.90,74.02,13.6,74.71,83.66,83.47,12.0,77,performance	end_to_end_mean_ms column
+bench-da3-s-float-518x518-npu-invoke	133.36 ms	measured	results/bench_log.csv	133.36,133.57,133.97,7.5,134.40,143.30,143.27,7.0,137,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-da3-s-float-518x518-npu-e2e	143.30 ms	measured	results/bench_log.csv	133.36,133.57,133.97,7.5,134.40,143.30,143.27,7.0,137,performance	end_to_end_mean_ms column
+bench-da3-s-w8a8-518x518-npu-invoke	120.66 ms	measured	results/bench_log.csv	120.66,120.85,121.13,8.3,121.68,130.05,130.01,7.7,123,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-da3-s-w8a8-518x518-npu-e2e	130.05 ms	measured	results/bench_log.csv	120.66,120.85,121.13,8.3,121.68,130.05,130.01,7.7,123,performance	end_to_end_mean_ms column
+bench-yolo26n-depth-float-576x768-npu-invoke	25.83 ms	measured	results/bench_log.csv	25.83,25.63,26.45,38.7,27.48,39.17,38.88,25.5,30,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26n-depth-float-576x768-npu-e2e	39.17 ms	measured	results/bench_log.csv	25.83,25.63,26.45,38.7,27.48,39.17,38.88,25.5,30,performance	end_to_end_mean_ms column
+bench-yolo26n-depth-w8a8-576x768-npu-invoke	9.32 ms	measured	results/bench_log.csv	9.32,9.49,9.57,107.3,10.89,22.42,22.27,44.6,13,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26n-depth-w8a8-576x768-npu-e2e	22.42 ms	measured	results/bench_log.csv	9.32,9.49,9.57,107.3,10.89,22.42,22.27,44.6,13,performance	end_to_end_mean_ms column
+bench-yolo26m-depth-float-576x768-npu-invoke	50.11 ms	measured	results/bench_log.csv	50.11,50.03,50.68,20.0,51.75,63.60,63.36,15.7,54,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26m-depth-float-576x768-npu-e2e	63.60 ms	measured	results/bench_log.csv	50.11,50.03,50.68,20.0,51.75,63.60,63.36,15.7,54,performance	end_to_end_mean_ms column
+bench-yolo26m-depth-w8a8-576x768-npu-invoke	14.51 ms	measured	results/bench_log.csv	14.51,14.45,14.86,68.9,16.14,27.70,27.46,36.1,19,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26m-depth-w8a8-576x768-npu-e2e	27.70 ms	measured	results/bench_log.csv	14.51,14.45,14.86,68.9,16.14,27.70,27.46,36.1,19,performance	end_to_end_mean_ms column
+bench-dav2-s-w8a8-518x392-cpu-8t-invoke	333.17 ms	measured	results/bench_log.csv	333.17,331.68,339.86,3.0,333.94,345.09,342.74,2.9,342,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-dav2-s-w8a8-518x392-cpu-1t-invoke	925.39 ms	measured	results/bench_log.csv	925.39,925.40,925.73,1.1,926.14,933.66,933.41,1.1,932,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-da3-s-w8a8-518x518-cpu-8t-invoke	558.63 ms	measured	results/bench_log.csv	558.63,555.47,568.22,1.8,559.64,564.61,564.20,1.8,569,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26n-depth-w8a8-576x768-cpu-8t-invoke	41.86 ms	measured	results/bench_log.csv	41.86,41.64,42.75,23.9,43.49,56.78,56.51,17.6,71,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26n-depth-w8a8-576x768-cpu-1t-invoke	276.08 ms	measured	results/bench_log.csv	276.08,276.06,276.19,3.6,277.68,291.11,290.74,3.4,282,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-yolo26m-depth-w8a8-576x768-cpu-8t-invoke	112.84 ms	measured	results/bench_log.csv	112.84,111.37,118.27,8.9,114.47,132.82,129.14,7.5,125,performance	invoke_mean_ms column; bench.py, bench_all.sh
+bench-da3-s-float-518x518-npu-fps	7.5 FPS	measured	results/bench_log.csv	133.36,133.57,133.97,7.5,134.40,143.30,143.27,7.0,137,performance	invoke_fps column
+bench-yolo26n-depth-w8a8-576x768-npu-fps	107.3 FPS	measured	results/bench_log.csv	9.32,9.49,9.57,107.3,10.89,22.42,22.27,44.6,13,performance	invoke_fps column
+bench-dav2s-float-392-invoke-rounded	61.8 ms	measured	results/bench_log.csv	61.84,62.05,62.33,16.2,62.13,69.34,69.06,14.4,63,performance	61.84 rounded to 61.8 in the chart caption
+bench-dav2s-w8a8-392-invoke-rounded	41.9 ms	measured	results/bench_log.csv	41.85,41.71,42.38,23.9,42.62,49.61,49.28,20.2,44,performance	41.85 rounded to 41.9 in the chart caption
+bench-perf1-dav2-invoke	29.13 ms	measured	results/bench_log.csv	29.13,28.98,29.76,34.3,29.90,36.93,36.56,27.1,30,performance	invoke_mean_ms column, htp_performance_mode 1
+bench-perf1-n-invoke	5.84 ms	measured	results/bench_log.csv	5.84,5.84,5.88,171.2,7.38,18.77,18.52,53.3,10,performance	invoke_mean_ms column, htp_performance_mode 1
+bench-perf1-m-invoke	9.83 ms	measured	results/bench_log.csv	9.83,9.83,9.86,101.7,11.37,22.80,22.63,43.9,14,performance	invoke_mean_ms column, htp_performance_mode 1
+bench-ratio-dav2-cpu8	8.0x	derived	results/bench_log.csv	-	333.17 / 41.85 = 7.961 (DAv2-S w8a8 518x392 CPU 8t / NPU invoke)
+bench-ratio-dav2-cpu1	22.1x	derived	results/bench_log.csv	-	925.39 / 41.85 = 22.112 (CPU 1t / NPU invoke)
+bench-ratio-da3-cpu8	4.6x	derived	results/bench_log.csv	-	558.63 / 120.66 = 4.630 (DA3-S w8a8 CPU 8t / NPU invoke)
+bench-ratio-yolo26n-cpu8	4.5x	derived	results/bench_log.csv	-	41.86 / 9.32 = 4.491 (YOLO26n w8a8 CPU 8t / NPU invoke); also 41.85 / 9.32 = 4.490 (DAv2-S w8a8 518x392 / YOLO26n w8a8, NPU invoke)
+bench-ratio-yolo26n-cpu1	29.6x	derived	results/bench_log.csv	-	276.08 / 9.32 = 29.622 (CPU 1t / NPU invoke)
+bench-ratio-yolo26m-cpu8	7.8x	derived	results/bench_log.csv	-	112.84 / 14.51 = 7.777 (YOLO26m w8a8 CPU 8t / NPU invoke)
+bench-ratio-quant-yolo26m	3.5x	derived	results/bench_log.csv	-	50.11 / 14.51 = 3.453 (float / w8a8 NPU invoke)
+bench-ratio-quant-yolo26n	2.8x	derived	results/bench_log.csv	-	25.83 / 9.32 = 2.771 (float / w8a8 NPU invoke); also 41.85 / 14.51 = 2.884 (DAv2-S w8a8 518x392 / YOLO26m w8a8, NPU invoke, README "2.9x faster")
+bench-ratio-1p5x	1.5x	derived	results/bench_log.csv	-	61.84 / 41.85 = 1.478 (518x392 float / w8a8 NPU invoke); also 9.32 / 5.84 = 1.596 (YOLO26n default / performance mode 1) and 14.51 / 9.83 = 1.476 (YOLO26m default / performance mode 1)
+bench-ratio-quant-da3	1.1x	derived	results/bench_log.csv	-	133.36 / 120.66 = 1.105 (float / w8a8 NPU invoke)
+bench-ratio-perf1-dav2	1.4x	derived	results/bench_log.csv	-	41.85 / 29.13 = 1.437 (default / performance mode 1 invoke, DAv2-S w8a8)
+bench-ratio-aihub-n	1.85x	measured	results/aihub_compare.log	5.05     9.32  1.85x	board default-mode invoke / AI Hub farm profile, aihub_compare.py
+bench-ratio-aihub-m	1.68x	measured	results/aihub_compare.log	8.64    14.51  1.68x	board default-mode invoke / AI Hub farm profile, aihub_compare.py
+bench-ratio-aihub-perf1-n	1.16x	derived	results/bench_log.csv	-	5.84 / 5.05 = 1.156 (board perf-1 invoke / AI Hub farm ms; YOLO26n)
+bench-ratio-aihub-perf1-m	1.14x	derived	results/bench_log.csv	-	9.83 / 8.64 = 1.138 (board perf-1 invoke / AI Hub farm ms; YOLO26m)
+calib-bright-141	141/255	measured	results/calib_experiment.log	market-crowd          141/255	calib_experiment.py brightness column
+calib-bright-145	147/255	measured	results/calib_experiment.log	room-desk             147/255	calib_experiment.py brightness column
+calib-bright-46	46/255	measured	results/calib_experiment.log	night-market           46/255	calib_experiment.py brightness column
+calib-room-nyu	0.076	measured	results/calib_experiment.log	room-desk             147/255      0.0760	NYU-only drift, DAv2-S w8a8 vs float
+calib-room-mixed	0.041	measured	results/calib_experiment.log	0.0760    0.0408	mixed-calibration drift, room-desk
+calib-room-pct	46.3%	measured	results/calib_experiment.log	0.0408     46.3%	change column, room-desk
+calib-market-nyu	0.054	measured	results/calib_experiment.log	141/255      0.0539	NYU-only drift, DAv2-S w8a8, market-crowd
+calib-market-mixed	0.030	measured	results/calib_experiment.log	0.0539    0.0296	mixed-calibration drift, market-crowd
+calib-market-pct	45.2%	measured	results/calib_experiment.log	0.0296     45.2%	change column, market-crowd
+calib-night-nyu	0.190	measured	results/calib_experiment.log	46/255      0.1901	NYU-only drift, DAv2-S w8a8, night-market
+calib-night-mixed	0.233	measured	results/calib_experiment.log	0.1901    0.2334	mixed-calibration drift, night-market
+calib-night-pct	22.7%	measured	results/calib_experiment.log	0.2334    -22.7%	change column, night-market (negative = worse)
+calib-pct-71	46%	derived	results/calib_experiment.log	-	46.3% (room-desk change) rounded to 46%
+night-yolo26m-night	0.047	measured	results/night_drift_yolo26m.log	night-market           46/255      0.0471	calib_experiment.py --float yolo26m, NYU-only column
+night-yolo26m-market	0.032	measured	results/night_drift_yolo26m.log	market-crowd          141/255      0.0315	same run, market-crowd; 0.0315 shown as 0.032
+night-ratio-dav2	3.5x	derived	results/calib_experiment.log	-	0.1901 / 0.0539 = 3.527 (DAv2-S w8a8 drift, night-market / market-crowd); README also writes this as "3.5 times"
+night-ratio-yolo26m	1.5x	derived	results/night_drift_yolo26m.log	-	0.0471 / 0.0315 = 1.495 (YOLO26m w8a8 drift, night-market / market-crowd)
+verify-pixels-82	86%	measured	results/verify_npu.log	85.66% of pixels >5%	verify_npu.py yolo26n-depth w8a8, worst of 5 frames; 85.66 shown as 86, best 77.69 as 78
+verify-corr-float	0.9999	derived	results/verify_npu.log	-	0.999963 (YOLO26n-depth float, frame 0, the lowest of the three float models over 5 frames) rounded down
+fidelity-npu-closer	1.38x	measured	results/quant_fidelity.log	NPU is 1.38x closer to float	quant_fidelity.py yolo26n-depth w8a8; 0.0856 / 0.0622 = 1.38
+aihub-dav2s-392-w8a8	24.46 ms	measured	results/aihub_compare.log	dav2s_518x392_w8a8              jpeyk6775    24.46	scripts/aihub_compare.py from AI Hub profile job jpeyk6775
+aihub-ratio-dav2-default	1.71x	measured	results/aihub_compare.log	24.46    41.85  1.71x	board default-mode invoke / farm
+aihub-ratio-dav2-perf	1.19x	measured	results/aihub_compare.log	29.13  1.19x	board perf-mode-1 invoke / farm
+zoo-48-of-216	48 of the 216	measured	results/zoo_assets_check.log	216 zoo models, 48 with external_repos	scripts/zoo_assets_check.py on qai-hub-models 0.59.0
+range-float-n	47.97 m	measured	results/range_check_float.log	23.19      0.0%       47.97	range_check.py on the float model, road-traffic-lights column
+range-float-m	44.75 m	measured	results/range_check_float.log	15.89      0.0%       44.75	range_check.py on the float model, road-traffic-lights column
+range-float-40m	40 m	derived	-	-	both float far values on the street clip (47.97 m, 44.75 m) exceed 40 m
+fidelity-dav2	1.19x	measured	results/quant_fidelity.log	NPU is 1.19x closer	quant_fidelity.py, Depth Anything V2-S w8a8
+ceiling-mixed-n	13.08 m	measured	results/output_range.log	int8    0.000   13.076	output_range.py; 13.076 shown as 13.08
+ceiling-mixed-m	11.22 m	measured	results/output_range.log	int8    0.000   11.223	output_range.py
+aihub-within-15	20%	derived	-	-	perf-mode-1 gap 1.19x/1.16x/1.14x in aihub_compare.log, all under 1.20x
+range-float-market-m	16 m	measured	results/range_check_float.log	15.89	range_check.py on the float model, market-crowd column, 15.89 shown as 16
+range-float-market-n	23 m	measured	results/range_check_float.log	23.19	range_check.py on the float model, market-crowd column, 23.19 shown as 23
+nyu-range-200mb	200 MB	config	scripts/fetch_assets.sh	first 200 MB	the byte range fetched from the NYU mirror (curl -r 0-209715199)
+range-mixed-npu-n	96.6%	measured	results/range_check_mixedcalib.log	13.08     96.6%	board_checks.sh, range_check.py on the NPU, mixed-calibration YOLO26n, road column
+range-mixed-npu-m	99.9%	measured	results/range_check_mixedcalib.log	11.22     99.9%	board_checks.sh, range_check.py on the NPU, mixed-calibration YOLO26m, road column
+nyu-rooms-med-dav2	0.969	measured	results/nyu_rooms_perframe.log	Depth Anything V2-S: median 0.969	scripts/mine_nyu.py
+nyu-rooms-med-y26m	0.917	measured	results/nyu_rooms_perframe.log	YOLO26m-depth: median 0.917	scripts/mine_nyu.py
+nyu-rooms-threshold	0.8	config	scripts/mine_nyu.py	< 0.8	cut-off chosen for the count
+nyu-rooms-191-dav2	0.84	measured	results/nyu_rooms_perframe.log	0.837	scripts/mine_nyu.py, room 00191 (0.837, image label rounds)
+nyu-rooms-191-y26m	0.23	measured	results/nyu_rooms_perframe.log	0.230	scripts/mine_nyu.py, room 00191
+nyu-rooms-168-dav2	0.87	measured	results/nyu_rooms_perframe.log	0.870	scripts/mine_nyu.py, room 00168
+nyu-rooms-168-y26m	0.29	measured	results/nyu_rooms_perframe.log	0.287	scripts/mine_nyu.py, room 00168 (0.287, image label rounds)
+nyu-rooms-best	0.99	measured	results/nyu_rooms_perframe.log	0.990	scripts/mine_nyu.py, rooms 00330 and 00056 (0.989-0.994)
+spill-yolo26m-float	81.4 MB	measured	results/ddr_spill.log	yolo26m-depth_576x768_float             81.4	DDR spill, YOLO26m-depth float
+spill-da3-w8a8	250.1 MB	measured	results/ddr_spill.log	da3_518x518_w8a8                       250.1	DDR spill, V3 w8a8
+bench-n-fastest	8.56 ms	measured	results/bench_all.log	8.56     9.32     9.49   10.9%	bench_median.py: fastest, middle and slowest of five runs, YOLO26n-depth w8a8
+bench-n-slowest	9.49 ms	measured	results/bench_all.log	8.56     9.32     9.49   10.9%	same row, slowest run
+bench-spread	5%	derived	results/bench_all.log	-	spread column of bench_median.py: every NPU row but YOLO26n-depth w8a8 (10.9%) is 4.9% or less
+bench-perf-spread	0.3%	measured	results/bench_all.log	9.82     9.83     9.85    0.3%	bench_median.py, YOLO26m-depth w8a8 at performance mode 1; YOLO26n-depth is 0.2%
+bench-perf-spread-v2	2%	derived	results/bench_all.log	-	bench_median.py spread, DAv2-S w8a8 518x392 at performance mode 1: 2.4%, rounded
+bench-ratio-perf-n	1.6x	derived	results/bench_log.csv	-	9.32 / 5.84 = 1.596 (YOLO26n default / performance mode 1); also 120.66 / 73.71 = 1.637 and 133.36 / 85.99 = 1.551 (V3 / V2 at 518x518, w8a8 and float), and in temporal.log 12.8 / 8.1 = 1.58 (highest / lowest float churn)
+bench-ratio-v2-518	1.2x	derived	results/bench_log.csv	-	85.99 / 73.71 = 1.167 (V2-S 518x518 float / w8a8 NPU invoke)
+bench-ratio-v3f-mf	2.7x	derived	results/bench_log.csv	-	133.36 / 50.11 = 2.661 (V3 float / YOLO26m float NPU invoke)
+nyu-frames-135	135 readable frames	measured	results/nyu_rooms_perframe.log	# 135 frames (every readable file	scripts/mine_nyu.py header
+nyu-frames-3	3 frames	measured	results/nyu_rooms_perframe.log	frames below 0.8: 3 of 135	scripts/mine_nyu.py, Depth Anything V2-S
+spill-yolo26m-float-2	84.9 MB	derived	results/range_check_float.log	-	spill_bytes=84858880 / 1e6, the same YOLO26m-depth float file prepared in another run
+spill-v2f-518	92.0 MB	measured	results/ddr_spill.log	dav2s_518x518_float                     92.0	DDR spill, V2-S float 518x518; w8a8 is 0.0

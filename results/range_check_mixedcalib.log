@@ -1,0 +1,25 @@
+# ./venv/bin/python scripts/range_check.py --backend htp --models models/mixedcalib/*.tflite   (2026-12-10T07:15:10+00:00, IQ-9075)
+# YOLO26-depth w8a8 quantized on test-data/calib-mixed (12 NYU + 8 night-market + 4 daylight market-street frames)
+
+
+
+
+model                                  room-empty-static          market-crowd   road-traffic-lights
+                                     far value  % pinned   far value  % pinned   far value  % pinned
+----------------------------------------------------------------------------------------------------
+yolo26n-depth_576x768_w8a8                4.86      0.1%       12.06      4.3%       13.08     96.6%
+yolo26m-depth_576x768_w8a8                4.93      0.1%       11.22     15.7%       11.22     99.9%
+
+'far value' is the model's own extreme output, in whatever units it emits.
+'% pinned' is the share of the frame within 0.5% of it.
+
+The two families pin for different reasons, and the difference matters more than
+the percentage does:
+
+  Depth Anything emits inverse depth, so its far extreme is 0, which is the
+  honest representation of "past my range". It stops telling far things apart
+  while the near and mid field keep full gradient.
+
+  YOLO26-depth emits metres, so its far extreme is a specific finite distance.
+  Outdoors that distance is mid-field, so everything beyond it collapses onto
+  one wrong number rather than onto infinity.

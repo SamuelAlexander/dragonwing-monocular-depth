@@ -1,0 +1,49 @@
+# ./venv/bin/python scripts/temporal.py --model <m> --source test-data/room-empty-static.mp4 --backend htp   (2026-12-10T07:12:54+00:00, IQ-9075, QAIRT 2.46)
+
+
+dav2s_518x392_float.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0026   mean |delta nearness| between frames
+  churn  8.1%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+dav2s_518x392_w8a8.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0139   mean |delta nearness| between frames
+  churn  23.4%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+da3_518x518_float.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0026   mean |delta nearness| between frames
+  churn  8.6%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+da3_518x518_w8a8.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0210   mean |delta nearness| between frames
+  churn  32.1%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+yolo26n-depth_576x768_float.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0053   mean |delta nearness| between frames
+  churn  12.8%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+yolo26n-depth_576x768_w8a8.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0169   mean |delta nearness| between frames
+  churn  39.6%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+yolo26m-depth_576x768_float.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0035   mean |delta nearness| between frames
+  churn  10.6%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)
+
+
+yolo26m-depth_576x768_w8a8.tflite  (htp, 30 frames, stride 2, 518x392)
+  drift  0.0073   mean |delta nearness| between frames
+  churn  20.0%   slicer pixels flipping per frame
+  input  0.67/255 mean pixel change (the shared noise floor)

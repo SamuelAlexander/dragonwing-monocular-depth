@@ -1,0 +1,17 @@
+# ./venv/bin/python scripts/calib_experiment.py --float models/yolo26m-depth_576x768_float.tflite --original models/yolo26m-depth_576x768_w8a8.tflite --mixed models/yolo26m-depth_576x768_w8a8.tflite   (2026-12-24T03:40:15+00:00, IQ-9075 NPU)
+# only the NYU-only column applies: there is one YOLO26m-depth w8a8, so --mixed repeats it
+
+
+
+
+
+
+Quantization damage: how far w8a8 drifts from the same model in float
+
+scene             brightness    NYU-only     mixed    change
+------------------------------------------------------------
+night-market           46/255      0.0471    0.0471      0.0%
+market-crowd          141/255      0.0315    0.0315      0.0%
+room-desk             147/255      0.0331    0.0331      0.0%
+
+'change' is how much the mixed calibration reduced the damage.

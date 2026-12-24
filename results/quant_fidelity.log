@@ -1,0 +1,40 @@
+# ./venv/bin/python scripts/quant_fidelity.py --float models/yolo26n-depth_576x768_float.tflite --quant models/yolo26n-depth_576x768_w8a8.tflite --frames test-data/room-desk.mp4   (2026-12-24T03:39:42+00:00)
+
+
+reference : models/yolo26n-depth_576x768_float.tflite (CPU float, NCHW)
+quantized : models/yolo26n-depth_576x768_w8a8.tflite (NCHW)
+5 frames from test-data/room-desk.mp4
+
+  frame 0: quant-vs-float  CPU 0.0953  NPU 0.0601  -> NPU closer
+  frame 1: quant-vs-float  CPU 0.0880  NPU 0.0614  -> NPU closer
+  frame 2: quant-vs-float  CPU 0.0799  NPU 0.0650  -> NPU closer
+  frame 3: quant-vs-float  CPU 0.0887  NPU 0.0579  -> NPU closer
+  frame 4: quant-vs-float  CPU 0.0762  NPU 0.0663  -> NPU closer
+
+mean error against float reference:
+  quantized on CPU : 0.0856
+  quantized on NPU : 0.0622
+  CPU vs NPU       : 0.1372
+
+NPU is 1.38x closer to float. Off-board scoring understates the deployed model.
+
+# ./venv/bin/python scripts/quant_fidelity.py --float models/dav2s_518x392_float.tflite --quant models/dav2s_518x392_w8a8.tflite --frames test-data/room-desk.mp4   (2026-12-24T03:39:47+00:00)
+
+
+reference : models/dav2s_518x392_float.tflite (CPU float, NHWC)
+quantized : models/dav2s_518x392_w8a8.tflite (NCHW)
+5 frames from test-data/room-desk.mp4
+
+  frame 0: quant-vs-float  CPU 0.0944  NPU 0.0727  -> NPU closer
+  frame 1: quant-vs-float  CPU 0.0630  NPU 0.0551  -> NPU closer
+  frame 2: quant-vs-float  CPU 0.0856  NPU 0.0735  -> NPU closer
+  frame 3: quant-vs-float  CPU 0.0808  NPU 0.0651  -> NPU closer
+  frame 4: quant-vs-float  CPU 0.0767  NPU 0.0697  -> NPU closer
+
+mean error against float reference:
+  quantized on CPU : 0.0801
+  quantized on NPU : 0.0672
+  CPU vs NPU       : 0.0251
+
+NPU is 1.19x closer to float. Off-board scoring understates the deployed model.
+

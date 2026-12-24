@@ -1,0 +1,12 @@
+# QA sheets from safezone-sheet: checks, not published media
+*-safezone.png
+# images/hero.mp4 (release asset, not in git): the inferno depth map's orange band of a near
+# person matches the amber state color within check-brand's tolerance (a false FLAG at 3.6 s,
+# a depth color, not a state fill). Its frames, mark included, are checked in images/hero.gif.
+images/hero.mp4
+# the how-it-works diagram's inputs: the explainer's frame and nearness map and the grounds
+# (images/src/how-it-works*.html); the diagrams carry the mark
+images/src/assets/
+# the office clip's window blind, close to the camera: inferno's orange band in the heatmap and
+# sonar panes reads as a block of copper (a depth color, not a brand fill); frames 28 and 67 checked
+images/demo-modes.gif  rule:copper-fill  # inferno depth color on the near window blind

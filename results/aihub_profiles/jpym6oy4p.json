@@ -1,0 +1,7533 @@
+{
+ "job_id": "jpym6oy4p",
+ "name": "future-model-j579xe8rg",
+ "device": "Dragonwing IQ-9075 EVK",
+ "date": "2026-07-30 16:16:11",
+ "model": "job_j579xe8rg_optimized_tflite",
+ "profile": {
+  "execution_summary": {
+   "estimated_inference_time": 79257,
+   "estimated_inference_peak_memory": 87539712,
+   "first_load_time": 23377926,
+   "first_load_peak_memory": 602615808,
+   "warm_load_time": 263586,
+   "warm_load_peak_memory": 82489344,
+   "compile_time": 0,
+   "compile_peak_memory": 0,
+   "compile_memory_increase_range": [
+    0,
+    0
+   ],
+   "compile_memory_peak_range": [
+    0,
+    0
+   ],
+   "first_load_memory_increase_range": [
+    276928672,
+    277752592
+   ],
+   "first_load_memory_peak_range": [
+    599748608,
+    600572528
+   ],
+   "warm_load_memory_increase_range": [
+    18446744073705373504,
+    18446744073706657520
+   ],
+   "warm_load_memory_peak_range": [
+    79085568,
+    80369584
+   ],
+   "inference_memory_increase_range": [
+    0,
+    1120016
+   ],
+   "inference_memory_peak_range": [
+    1101824,
+    84888736
+   ],
+   "all_compile_times": [],
+   "all_first_load_times": [
+    23377926
+   ],
+   "all_warm_load_times": [
+    263586
+   ],
+   "all_inference_times": [
+    81229,
+    79685,
+    80315,
+    79492,
+    79910,
+    79599,
+    79982,
+    79991,
+    80020,
+    79982,
+    79560,
+    79503,
+    79897,
+    80406,
+    79257,
+    80211,
+    80303,
+    79858,
+    80352,
+    80358,
+    80285,
+    80008,
+    79623,
+    80358,
+    79905,
+    80095,
+    80055,
+    79756,
+    80130,
+    80051,
+    80034,
+    79985,
+    79508,
+    80427,
+    80044,
+    79717,
+    80262,
+    80004,
+    79715,
+    79662,
+    80512,
+    80333,
+    79791,
+    79986,
+    80021,
+    79705,
+    80246,
+    80342,
+    79702,
+    79963,
+    80011,
+    79688,
+    80347,
+    79722,
+    80251,
+    79981,
+    79681,
+    80328,
+    80042,
+    79961,
+    80031,
+    79713,
+    80215,
+    80023,
+    79986,
+    80029,
+    79778,
+    80202,
+    80000,
+    79991,
+    79996,
+    79691,
+    80289,
+    80054,
+    79945,
+    79710,
+    80290,
+    80023,
+    79548,
+    80299,
+    80164,
+    79586,
+    80389,
+    80018,
+    80120,
+    79828,
+    80041,
+    80000,
+    79985,
+    79979,
+    79996,
+    80007,
+    79939,
+    80074,
+    80006,
+    79970,
+    80021,
+    79548,
+    80387,
+    80059
+   ]
+  },
+  "execution_detail": [
+   {
+    "name": "model/tf.math.subtract/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 1167,
+    "execution_cycles": 1747468
+   },
+   {
+    "name": "model/tf.math.divide/truediv/y",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 764,
+    "execution_cycles": 1144551
+   },
+   {
+    "name": "model/tf.compat.v1.transpose/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 266,
+    "execution_cycles": 398089
+   },
+   {
+    "name": "model/tf.math.add/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 630,
+    "execution_cycles": 943165
+   },
+   {
+    "name": "model/tf.expand_dims/ExpandDims",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.concat/.model/backbone/Concat",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 14,
+    "execution_cycles": 21247
+   },
+   {
+    "name": "model/tf.math.add_1/Add/y",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 250,
+    "execution_cycles": 374089
+   },
+   {
+    "name": "model/tf.math.add_1/Add/y1",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_1/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_1/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_2/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_1/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_1/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 476,
+    "execution_cycles": 712981
+   },
+   {
+    "name": "model/tf.math.add_2/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 453,
+    "execution_cycles": 678730
+   },
+   {
+    "name": "model/tf.reshape_1/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_1/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 510,
+    "execution_cycles": 764363
+   },
+   {
+    "name": "model/tf.unstack/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 87,
+    "execution_cycles": 129677
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_2/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 581,
+    "execution_cycles": 870124
+   },
+   {
+    "name": "model/tf.math.multiply_3/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6516,
+    "execution_cycles": 9757613
+   },
+   {
+    "name": "model/tf.linalg.matmul_2/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 356,
+    "execution_cycles": 532437
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_3/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_2/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_3/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 103,
+    "execution_cycles": 154656
+   },
+   {
+    "name": "model/tf.math.add_4/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 8,
+    "execution_cycles": 12489
+   },
+   {
+    "name": "model/tf.math.reduce_mean_2/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_1/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_3/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_2/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_1/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_4/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_5/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_6/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_2/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_3/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 418,
+    "execution_cycles": 626472
+   },
+   {
+    "name": "model/tf.math.add_5/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 347,
+    "execution_cycles": 519090
+   },
+   {
+    "name": "model/tf.math.add_6/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 304,
+    "execution_cycles": 455879
+   },
+   {
+    "name": "model/tf.math.add_7/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 19,
+    "execution_cycles": 29162
+   },
+   {
+    "name": "model/tf.math.reduce_mean_4/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_2/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_5/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_4/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_2/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_7/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_8/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_9/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_3/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_5/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 417,
+    "execution_cycles": 624967
+   },
+   {
+    "name": "model/tf.math.add_8/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 489,
+    "execution_cycles": 733052
+   },
+   {
+    "name": "model/tf.reshape_3/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_4/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 502,
+    "execution_cycles": 751250
+   },
+   {
+    "name": "model/tf.unstack_3/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 82,
+    "execution_cycles": 122869
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_5/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 562,
+    "execution_cycles": 842131
+   },
+   {
+    "name": "model/tf.math.multiply_10/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_1/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6525,
+    "execution_cycles": 9772261
+   },
+   {
+    "name": "model/tf.linalg.matmul_8/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 344,
+    "execution_cycles": 515465
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_6/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_4/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_9/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 104,
+    "execution_cycles": 156097
+   },
+   {
+    "name": "model/tf.math.add_10/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 8,
+    "execution_cycles": 11992
+   },
+   {
+    "name": "model/tf.math.reduce_mean_6/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_3/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_7/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_6/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_3/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_11/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_12/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_13/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_4/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_7/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 420,
+    "execution_cycles": 628593
+   },
+   {
+    "name": "model/tf.math.add_11/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_1/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 349,
+    "execution_cycles": 523141
+   },
+   {
+    "name": "model/tf.math.add_12/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 298,
+    "execution_cycles": 447022
+   },
+   {
+    "name": "model/tf.math.add_13/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 30417
+   },
+   {
+    "name": "model/tf.math.reduce_mean_8/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_4/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_9/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_8/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_4/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_14/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_15/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_16/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_5/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_9/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 418,
+    "execution_cycles": 625276
+   },
+   {
+    "name": "model/tf.math.add_14/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 490,
+    "execution_cycles": 733324
+   },
+   {
+    "name": "model/tf.reshape_5/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_7/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 504,
+    "execution_cycles": 754194
+   },
+   {
+    "name": "model/tf.unstack_6/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 82,
+    "execution_cycles": 122817
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_8/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 562,
+    "execution_cycles": 842100
+   },
+   {
+    "name": "model/tf.math.multiply_17/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_2/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6523,
+    "execution_cycles": 9768345
+   },
+   {
+    "name": "model/tf.linalg.matmul_14/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 344,
+    "execution_cycles": 515235
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_9/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_6/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_15/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 102,
+    "execution_cycles": 153135
+   },
+   {
+    "name": "model/tf.math.add_16/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 9,
+    "execution_cycles": 13290
+   },
+   {
+    "name": "model/tf.math.reduce_mean_10/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_5/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_11/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_10/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_5/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_18/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_19/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_20/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_6/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_11/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 419,
+    "execution_cycles": 627049
+   },
+   {
+    "name": "model/tf.math.add_17/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_2/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 351,
+    "execution_cycles": 525439
+   },
+   {
+    "name": "model/tf.math.add_18/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 313,
+    "execution_cycles": 468108
+   },
+   {
+    "name": "model/tf.math.add_19/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 30447
+   },
+   {
+    "name": "model/tf.math.reduce_mean_12/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_6/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_13/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_12/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_6/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_21/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_22/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_23/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_7/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_13/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 418,
+    "execution_cycles": 625856
+   },
+   {
+    "name": "model/tf.math.add_20/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 497,
+    "execution_cycles": 743948
+   },
+   {
+    "name": "model/tf.reshape_7/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_10/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 506,
+    "execution_cycles": 757109
+   },
+   {
+    "name": "model/tf.unstack_10/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 82,
+    "execution_cycles": 123432
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_11/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 564,
+    "execution_cycles": 843966
+   },
+   {
+    "name": "model/tf.math.multiply_24/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_3/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6533,
+    "execution_cycles": 9783336
+   },
+   {
+    "name": "model/tf.linalg.matmul_20/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 346,
+    "execution_cycles": 517721
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_12/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_8/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_21/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 106,
+    "execution_cycles": 158383
+   },
+   {
+    "name": "model/tf.math.add_22/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 11,
+    "execution_cycles": 16342
+   },
+   {
+    "name": "model/tf.math.reduce_mean_14/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_7/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_15/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_14/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_7/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_25/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_26/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_27/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_8/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_15/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 422,
+    "execution_cycles": 631719
+   },
+   {
+    "name": "model/tf.math.add_23/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_3/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 347,
+    "execution_cycles": 519209
+   },
+   {
+    "name": "model/tf.math.add_24/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 290,
+    "execution_cycles": 434003
+   },
+   {
+    "name": "model/tf.math.add_25/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 9,
+    "execution_cycles": 13558
+   },
+   {
+    "name": "model/tf.reshape_9/Reshape",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 85,
+    "execution_cycles": 127085
+   },
+   {
+    "name": "model/tf.__operators__.add_16/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 54,
+    "execution_cycles": 81244
+   },
+   {
+    "name": "model/tf.reshape_10/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_16/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_8/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_17/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_17/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_8/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_29/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_30/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_31/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_9/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_18/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 419,
+    "execution_cycles": 627460
+   },
+   {
+    "name": "model/tf.math.add_26/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 485,
+    "execution_cycles": 726237
+   },
+   {
+    "name": "model/tf.reshape_11/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_13/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 505,
+    "execution_cycles": 756995
+   },
+   {
+    "name": "model/tf.unstack_12/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 113,
+    "execution_cycles": 169426
+   },
+   {
+    "name": "model/tf.math.reduce_mean_18/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_9/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_19/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_19/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_9/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_32/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_33/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_34/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_10/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_20/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 329,
+    "execution_cycles": 493236
+   },
+   {
+    "name": "model/tf.math.reduce_mean_20/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_10/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_21/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_21/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_10/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_35/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_36/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_37/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_11/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_22/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 328,
+    "execution_cycles": 490574
+   },
+   {
+    "name": "model/tf.strided_slice/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_38/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 239,
+    "execution_cycles": 357871
+   },
+   {
+    "name": "model/tf.strided_slice_1/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_40/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 243,
+    "execution_cycles": 364300
+   },
+   {
+    "name": "model/tf.strided_slice_10/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_11/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 93790
+   },
+   {
+    "name": "model/tf.math.negative_3/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 88445
+   },
+   {
+    "name": "model/tf.concat_5/.model/backbone/blocks.4/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_45/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 279,
+    "execution_cycles": 418245
+   },
+   {
+    "name": "model/tf.strided_slice_2/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_3/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 71,
+    "execution_cycles": 106058
+   },
+   {
+    "name": "model/tf.math.negative/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 87873
+   },
+   {
+    "name": "model/tf.concat_1/.model/backbone/blocks.4/attn//Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_39/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 278,
+    "execution_cycles": 416682
+   },
+   {
+    "name": "model/tf.math.add_27/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29403
+   },
+   {
+    "name": "model/tf.strided_slice_4/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_5/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 74,
+    "execution_cycles": 110991
+   },
+   {
+    "name": "model/tf.math.negative_1/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 89010
+   },
+   {
+    "name": "model/tf.concat_2/.model/backbone/blocks.4/attn//Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_41/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 281,
+    "execution_cycles": 420628
+   },
+   {
+    "name": "model/tf.math.add_28/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 19,
+    "execution_cycles": 28057
+   },
+   {
+    "name": "model/tf.concat_3/.model/backbone/blocks.4/attn//Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_6/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_42/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 247,
+    "execution_cycles": 370635
+   },
+   {
+    "name": "model/tf.strided_slice_7/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_44/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 231,
+    "execution_cycles": 345211
+   },
+   {
+    "name": "model/tf.math.add_30/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29794
+   },
+   {
+    "name": "model/tf.strided_slice_8/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_9/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 66,
+    "execution_cycles": 98614
+   },
+   {
+    "name": "model/tf.math.negative_2/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 91597
+   },
+   {
+    "name": "model/tf.concat_4/.model/backbone/blocks.4/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_43/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 284,
+    "execution_cycles": 425840
+   },
+   {
+    "name": "model/tf.math.add_29/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 33729
+   },
+   {
+    "name": "model/tf.concat_6/.model/backbone/blocks.4/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 75,
+    "execution_cycles": 112489
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_14/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 710,
+    "execution_cycles": 1063526
+   },
+   {
+    "name": "model/tf.math.multiply_46/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_4/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6566,
+    "execution_cycles": 9832535
+   },
+   {
+    "name": "model/tf.linalg.matmul_26/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 349,
+    "execution_cycles": 523381
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_15/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_12/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_31/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 108,
+    "execution_cycles": 161169
+   },
+   {
+    "name": "model/tf.math.add_32/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 14947
+   },
+   {
+    "name": "model/tf.math.reduce_mean_22/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_11/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_23/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_23/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_11/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_47/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_48/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_49/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_12/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_24/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 430,
+    "execution_cycles": 643458
+   },
+   {
+    "name": "model/tf.math.add_33/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_4/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 351,
+    "execution_cycles": 526057
+   },
+   {
+    "name": "model/tf.math.add_34/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 310,
+    "execution_cycles": 464865
+   },
+   {
+    "name": "model/tf.math.add_35/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1074,
+    "execution_cycles": 1607866
+   },
+   {
+    "name": "model/tf.reshape_13/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_24/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_12/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_25/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_25/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_12/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_50/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_51/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_52/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_13/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_26/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 422,
+    "execution_cycles": 632003
+   },
+   {
+    "name": "model/tf.math.add_36/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 497,
+    "execution_cycles": 744212
+   },
+   {
+    "name": "model/tf.reshape_15/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_16/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 516,
+    "execution_cycles": 772851
+   },
+   {
+    "name": "model/tf.unstack_15/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 120,
+    "execution_cycles": 179512
+   },
+   {
+    "name": "model/tf.math.reduce_mean_26/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_13/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_27/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_27/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_13/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_53/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_54/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_55/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_14/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_28/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 323,
+    "execution_cycles": 483539
+   },
+   {
+    "name": "model/tf.strided_slice_12/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_59/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 161,
+    "execution_cycles": 241110
+   },
+   {
+    "name": "model/tf.strided_slice_13/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_61/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 151,
+    "execution_cycles": 226449
+   },
+   {
+    "name": "model/tf.strided_slice_14/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_15/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 71,
+    "execution_cycles": 105683
+   },
+   {
+    "name": "model/tf.math.negative_4/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 88294
+   },
+   {
+    "name": "model/tf.concat_7/.model/backbone/blocks.5/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_60/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 213,
+    "execution_cycles": 319645
+   },
+   {
+    "name": "model/tf.math.add_37/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 18,
+    "execution_cycles": 27563
+   },
+   {
+    "name": "model/tf.strided_slice_16/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_17/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 94375
+   },
+   {
+    "name": "model/tf.math.negative_5/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 85061
+   },
+   {
+    "name": "model/tf.concat_8/.model/backbone/blocks.5/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_62/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 189,
+    "execution_cycles": 283505
+   },
+   {
+    "name": "model/tf.math.add_38/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 17,
+    "execution_cycles": 25617
+   },
+   {
+    "name": "model/tf.concat_9/.model/backbone/blocks.5/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_28/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_14/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_29/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_29/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_14/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_56/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_57/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_58/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_15/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_30/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 318,
+    "execution_cycles": 476134
+   },
+   {
+    "name": "model/tf.strided_slice_18/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_63/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 150,
+    "execution_cycles": 224097
+   },
+   {
+    "name": "model/tf.strided_slice_19/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_65/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 148,
+    "execution_cycles": 221803
+   },
+   {
+    "name": "model/tf.strided_slice_20/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_21/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 96200
+   },
+   {
+    "name": "model/tf.math.negative_6/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 85399
+   },
+   {
+    "name": "model/tf.concat_10/.model/backbone/blocks.5/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_64/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 186,
+    "execution_cycles": 278564
+   },
+   {
+    "name": "model/tf.math.add_39/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 34831
+   },
+   {
+    "name": "model/tf.strided_slice_22/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_23/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 95181
+   },
+   {
+    "name": "model/tf.math.negative_7/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 60,
+    "execution_cycles": 89994
+   },
+   {
+    "name": "model/tf.concat_11/.model/backbone/blocks.5/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_66/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 186,
+    "execution_cycles": 279233
+   },
+   {
+    "name": "model/tf.math.add_40/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29654
+   },
+   {
+    "name": "model/tf.concat_12/.model/backbone/blocks.5/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 62,
+    "execution_cycles": 92863
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_17/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 665,
+    "execution_cycles": 996503
+   },
+   {
+    "name": "model/tf.math.multiply_67/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_5/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6577,
+    "execution_cycles": 9850042
+   },
+   {
+    "name": "model/tf.linalg.matmul_32/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 350,
+    "execution_cycles": 524002
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_18/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_16/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_41/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 104,
+    "execution_cycles": 156206
+   },
+   {
+    "name": "model/tf.math.add_42/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 15081
+   },
+   {
+    "name": "model/tf.math.reduce_mean_30/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_15/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_31/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_31/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_15/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_68/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_69/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_70/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_16/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_32/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 423,
+    "execution_cycles": 632866
+   },
+   {
+    "name": "model/tf.math.add_43/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_5/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 349,
+    "execution_cycles": 522556
+   },
+   {
+    "name": "model/tf.math.add_44/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 306,
+    "execution_cycles": 457753
+   },
+   {
+    "name": "model/tf.math.add_45/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1123,
+    "execution_cycles": 1681911
+   },
+   {
+    "name": "model/tf.reshape_17/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.concat_13/.model/backbone/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_32/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_16/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_33/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_33/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_16/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_71/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_72/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_73/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_17/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_34/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 420,
+    "execution_cycles": 628961
+   },
+   {
+    "name": "model/tf.math.add_46/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 489,
+    "execution_cycles": 732436
+   },
+   {
+    "name": "model/tf.reshape_19/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_19/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 505,
+    "execution_cycles": 756805
+   },
+   {
+    "name": "model/tf.unstack_18/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 114,
+    "execution_cycles": 170360
+   },
+   {
+    "name": "model/tf.math.reduce_mean_34/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_17/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_35/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_35/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_17/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_74/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_75/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_76/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_18/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_36/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 317,
+    "execution_cycles": 475345
+   },
+   {
+    "name": "model/tf.strided_slice_24/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_80/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 245,
+    "execution_cycles": 367448
+   },
+   {
+    "name": "model/tf.strided_slice_25/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_82/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 245,
+    "execution_cycles": 366451
+   },
+   {
+    "name": "model/tf.strided_slice_26/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_27/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 62,
+    "execution_cycles": 92304
+   },
+   {
+    "name": "model/tf.math.negative_8/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 56,
+    "execution_cycles": 83779
+   },
+   {
+    "name": "model/tf.concat_14/.model/backbone/blocks.6/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_81/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 281,
+    "execution_cycles": 420244
+   },
+   {
+    "name": "model/tf.math.add_47/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 21,
+    "execution_cycles": 31613
+   },
+   {
+    "name": "model/tf.strided_slice_28/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_29/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 68,
+    "execution_cycles": 102164
+   },
+   {
+    "name": "model/tf.math.negative_9/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 91804
+   },
+   {
+    "name": "model/tf.concat_15/.model/backbone/blocks.6/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_83/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 280,
+    "execution_cycles": 419866
+   },
+   {
+    "name": "model/tf.math.add_48/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29291
+   },
+   {
+    "name": "model/tf.concat_16/.model/backbone/blocks.6/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_36/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_18/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_37/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_37/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_18/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_77/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_78/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_79/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_19/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_38/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 323,
+    "execution_cycles": 484331
+   },
+   {
+    "name": "model/tf.strided_slice_30/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_84/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 249,
+    "execution_cycles": 372791
+   },
+   {
+    "name": "model/tf.strided_slice_31/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_86/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 229,
+    "execution_cycles": 343194
+   },
+   {
+    "name": "model/tf.strided_slice_32/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_33/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 67,
+    "execution_cycles": 100383
+   },
+   {
+    "name": "model/tf.math.negative_10/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 91586
+   },
+   {
+    "name": "model/tf.concat_17/.model/backbone/blocks.6/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_85/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 289,
+    "execution_cycles": 432565
+   },
+   {
+    "name": "model/tf.math.add_49/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 34670
+   },
+   {
+    "name": "model/tf.strided_slice_34/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_35/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 93896
+   },
+   {
+    "name": "model/tf.math.negative_11/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 86624
+   },
+   {
+    "name": "model/tf.concat_18/.model/backbone/blocks.6/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_87/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 283,
+    "execution_cycles": 423637
+   },
+   {
+    "name": "model/tf.math.add_50/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 30078
+   },
+   {
+    "name": "model/tf.concat_19/.model/backbone/blocks.6/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 73,
+    "execution_cycles": 108738
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_20/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 715,
+    "execution_cycles": 1070595
+   },
+   {
+    "name": "model/tf.math.multiply_88/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_6/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6607,
+    "execution_cycles": 9894384
+   },
+   {
+    "name": "model/tf.linalg.matmul_38/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 352,
+    "execution_cycles": 527260
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_21/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_20/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_51/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 110,
+    "execution_cycles": 164938
+   },
+   {
+    "name": "model/tf.math.add_52/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 16,
+    "execution_cycles": 24387
+   },
+   {
+    "name": "model/tf.math.reduce_mean_38/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_19/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_39/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_39/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_19/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_89/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_90/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_91/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_20/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_40/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 435,
+    "execution_cycles": 651186
+   },
+   {
+    "name": "model/tf.math.add_53/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_6/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 350,
+    "execution_cycles": 523904
+   },
+   {
+    "name": "model/tf.math.add_54/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 310,
+    "execution_cycles": 463869
+   },
+   {
+    "name": "model/tf.math.add_55/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1075,
+    "execution_cycles": 1609653
+   },
+   {
+    "name": "model/tf.reshape_21/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_40/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_20/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_41/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_41/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_20/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_92/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_93/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_94/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_21/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_42/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 428,
+    "execution_cycles": 641339
+   },
+   {
+    "name": "model/tf.math.add_56/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 494,
+    "execution_cycles": 740193
+   },
+   {
+    "name": "model/tf.reshape_23/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_22/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 518,
+    "execution_cycles": 776330
+   },
+   {
+    "name": "model/tf.unstack_21/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 119,
+    "execution_cycles": 178735
+   },
+   {
+    "name": "model/tf.math.reduce_mean_42/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_21/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_43/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_43/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_21/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_95/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_96/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_97/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_22/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_44/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 325,
+    "execution_cycles": 486481
+   },
+   {
+    "name": "model/tf.strided_slice_36/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_101/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 164,
+    "execution_cycles": 245169
+   },
+   {
+    "name": "model/tf.strided_slice_37/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_103/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 154,
+    "execution_cycles": 230765
+   },
+   {
+    "name": "model/tf.strided_slice_38/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_39/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 68,
+    "execution_cycles": 101229
+   },
+   {
+    "name": "model/tf.math.negative_12/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 86082
+   },
+   {
+    "name": "model/tf.concat_20/.model/backbone/blocks.7/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_102/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 219,
+    "execution_cycles": 328155
+   },
+   {
+    "name": "model/tf.math.add_57/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 18,
+    "execution_cycles": 27589
+   },
+   {
+    "name": "model/tf.strided_slice_40/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_41/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 62,
+    "execution_cycles": 93400
+   },
+   {
+    "name": "model/tf.math.negative_13/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 87360
+   },
+   {
+    "name": "model/tf.concat_21/.model/backbone/blocks.7/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_104/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 188,
+    "execution_cycles": 282182
+   },
+   {
+    "name": "model/tf.math.add_58/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 18,
+    "execution_cycles": 26547
+   },
+   {
+    "name": "model/tf.concat_22/.model/backbone/blocks.7/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_44/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_22/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_45/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_45/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_22/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_98/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_100/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_23/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_99/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_46/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 319,
+    "execution_cycles": 477127
+   },
+   {
+    "name": "model/tf.strided_slice_42/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_105/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 148,
+    "execution_cycles": 222320
+   },
+   {
+    "name": "model/tf.strided_slice_43/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_107/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 147,
+    "execution_cycles": 220105
+   },
+   {
+    "name": "model/tf.strided_slice_44/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_45/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 65,
+    "execution_cycles": 96784
+   },
+   {
+    "name": "model/tf.math.negative_14/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 86095
+   },
+   {
+    "name": "model/tf.concat_23/.model/backbone/blocks.7/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_106/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 190,
+    "execution_cycles": 284260
+   },
+   {
+    "name": "model/tf.math.add_59/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 24,
+    "execution_cycles": 35656
+   },
+   {
+    "name": "model/tf.strided_slice_46/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_47/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 95666
+   },
+   {
+    "name": "model/tf.math.negative_15/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 60,
+    "execution_cycles": 89792
+   },
+   {
+    "name": "model/tf.concat_24/.model/backbone/blocks.7/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_108/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 185,
+    "execution_cycles": 276686
+   },
+   {
+    "name": "model/tf.math.add_60/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29771
+   },
+   {
+    "name": "model/tf.concat_25/.model/backbone/blocks.7/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 70,
+    "execution_cycles": 105522
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_23/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 663,
+    "execution_cycles": 992734
+   },
+   {
+    "name": "model/tf.math.multiply_109/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_7/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6575,
+    "execution_cycles": 9846030
+   },
+   {
+    "name": "model/tf.linalg.matmul_44/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 351,
+    "execution_cycles": 525624
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_24/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_24/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_61/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 107,
+    "execution_cycles": 160026
+   },
+   {
+    "name": "model/tf.math.add_62/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 15344
+   },
+   {
+    "name": "model/tf.math.reduce_mean_46/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_23/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_47/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_47/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_23/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_110/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_111/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_112/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_24/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_48/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 421,
+    "execution_cycles": 631177
+   },
+   {
+    "name": "model/tf.math.add_63/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_7/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 351,
+    "execution_cycles": 525137
+   },
+   {
+    "name": "model/tf.math.add_64/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 300,
+    "execution_cycles": 449763
+   },
+   {
+    "name": "model/tf.math.add_65/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1053,
+    "execution_cycles": 1576391
+   },
+   {
+    "name": "model/tf.reshape_25/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.concat_26/.model/backbone/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_48/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_24/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_49/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_49/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_24/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_113/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_114/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_115/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_25/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_50/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 421,
+    "execution_cycles": 629769
+   },
+   {
+    "name": "model/tf.math.add_66/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 489,
+    "execution_cycles": 732381
+   },
+   {
+    "name": "model/tf.reshape_27/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_25/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 508,
+    "execution_cycles": 760981
+   },
+   {
+    "name": "model/tf.unstack_24/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 116,
+    "execution_cycles": 173294
+   },
+   {
+    "name": "model/tf.math.reduce_mean_50/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_25/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_51/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_51/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_25/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_116/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_117/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_118/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_26/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_52/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 318,
+    "execution_cycles": 476450
+   },
+   {
+    "name": "model/tf.strided_slice_48/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_122/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 245,
+    "execution_cycles": 367490
+   },
+   {
+    "name": "model/tf.strided_slice_49/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_124/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 252,
+    "execution_cycles": 377219
+   },
+   {
+    "name": "model/tf.strided_slice_50/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_51/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 60,
+    "execution_cycles": 90570
+   },
+   {
+    "name": "model/tf.math.negative_16/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 84748
+   },
+   {
+    "name": "model/tf.concat_27/.model/backbone/blocks.8/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_123/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 283,
+    "execution_cycles": 424502
+   },
+   {
+    "name": "model/tf.math.add_67/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 22,
+    "execution_cycles": 33297
+   },
+   {
+    "name": "model/tf.strided_slice_52/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_53/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 68,
+    "execution_cycles": 101912
+   },
+   {
+    "name": "model/tf.math.negative_17/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 87010
+   },
+   {
+    "name": "model/tf.concat_28/.model/backbone/blocks.8/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_125/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 288,
+    "execution_cycles": 431165
+   },
+   {
+    "name": "model/tf.math.add_68/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 18,
+    "execution_cycles": 26359
+   },
+   {
+    "name": "model/tf.concat_29/.model/backbone/blocks.8/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_52/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_26/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_53/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_53/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_26/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_119/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_120/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_121/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_27/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_54/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 339,
+    "execution_cycles": 507598
+   },
+   {
+    "name": "model/tf.strided_slice_54/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_126/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 253,
+    "execution_cycles": 378782
+   },
+   {
+    "name": "model/tf.strided_slice_55/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_128/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 229,
+    "execution_cycles": 342681
+   },
+   {
+    "name": "model/tf.strided_slice_56/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_57/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 67,
+    "execution_cycles": 100900
+   },
+   {
+    "name": "model/tf.math.negative_18/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 88335
+   },
+   {
+    "name": "model/tf.concat_30/.model/backbone/blocks.8/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_127/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 282,
+    "execution_cycles": 422020
+   },
+   {
+    "name": "model/tf.math.add_69/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 22,
+    "execution_cycles": 33159
+   },
+   {
+    "name": "model/tf.strided_slice_58/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_59/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 93763
+   },
+   {
+    "name": "model/tf.math.negative_19/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 91920
+   },
+   {
+    "name": "model/tf.concat_31/.model/backbone/blocks.8/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_129/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 284,
+    "execution_cycles": 426002
+   },
+   {
+    "name": "model/tf.math.add_70/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 30377
+   },
+   {
+    "name": "model/tf.concat_32/.model/backbone/blocks.8/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 73,
+    "execution_cycles": 109421
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_26/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 721,
+    "execution_cycles": 1079518
+   },
+   {
+    "name": "model/tf.math.multiply_130/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_8/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6586,
+    "execution_cycles": 9863537
+   },
+   {
+    "name": "model/tf.linalg.matmul_50/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 348,
+    "execution_cycles": 520816
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_27/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_28/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_71/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 110,
+    "execution_cycles": 164845
+   },
+   {
+    "name": "model/tf.math.add_72/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 17,
+    "execution_cycles": 25368
+   },
+   {
+    "name": "model/tf.math.reduce_mean_54/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_27/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_55/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_55/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_27/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_131/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_132/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_133/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_28/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_56/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 439,
+    "execution_cycles": 658142
+   },
+   {
+    "name": "model/tf.math.add_73/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_8/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 352,
+    "execution_cycles": 527829
+   },
+   {
+    "name": "model/tf.math.add_74/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 303,
+    "execution_cycles": 454431
+   },
+   {
+    "name": "model/tf.math.add_75/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1075,
+    "execution_cycles": 1609372
+   },
+   {
+    "name": "model/tf.reshape_29/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_56/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_28/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_57/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_57/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_28/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_134/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_135/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_136/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_29/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_58/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 428,
+    "execution_cycles": 640824
+   },
+   {
+    "name": "model/tf.math.add_76/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 494,
+    "execution_cycles": 739885
+   },
+   {
+    "name": "model/tf.reshape_31/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_28/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 518,
+    "execution_cycles": 775911
+   },
+   {
+    "name": "model/tf.unstack_27/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 117,
+    "execution_cycles": 175343
+   },
+   {
+    "name": "model/tf.math.reduce_mean_58/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_29/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_59/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_59/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_29/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_137/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_138/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_139/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_30/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_60/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 327,
+    "execution_cycles": 489807
+   },
+   {
+    "name": "model/tf.strided_slice_60/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_143/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 164,
+    "execution_cycles": 246124
+   },
+   {
+    "name": "model/tf.strided_slice_61/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_145/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 157,
+    "execution_cycles": 235203
+   },
+   {
+    "name": "model/tf.strided_slice_62/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_63/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 66,
+    "execution_cycles": 98922
+   },
+   {
+    "name": "model/tf.math.negative_20/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 85941
+   },
+   {
+    "name": "model/tf.concat_33/.model/backbone/blocks.9/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_144/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 213,
+    "execution_cycles": 318956
+   },
+   {
+    "name": "model/tf.math.add_77/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 19,
+    "execution_cycles": 27756
+   },
+   {
+    "name": "model/tf.strided_slice_64/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_65/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 94959
+   },
+   {
+    "name": "model/tf.math.negative_21/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 87638
+   },
+   {
+    "name": "model/tf.concat_34/.model/backbone/blocks.9/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_146/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 189,
+    "execution_cycles": 282432
+   },
+   {
+    "name": "model/tf.math.add_78/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 18,
+    "execution_cycles": 26276
+   },
+   {
+    "name": "model/tf.concat_35/.model/backbone/blocks.9/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_60/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_30/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_61/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_61/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_30/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_140/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_141/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_142/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_31/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_62/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 319,
+    "execution_cycles": 477263
+   },
+   {
+    "name": "model/tf.strided_slice_66/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_147/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 152,
+    "execution_cycles": 228173
+   },
+   {
+    "name": "model/tf.strided_slice_67/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_149/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 148,
+    "execution_cycles": 221155
+   },
+   {
+    "name": "model/tf.strided_slice_68/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_69/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 96404
+   },
+   {
+    "name": "model/tf.math.negative_22/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 87069
+   },
+   {
+    "name": "model/tf.concat_36/.model/backbone/blocks.9/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_148/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 192,
+    "execution_cycles": 286864
+   },
+   {
+    "name": "model/tf.math.add_79/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 35016
+   },
+   {
+    "name": "model/tf.strided_slice_70/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_71/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 62,
+    "execution_cycles": 93279
+   },
+   {
+    "name": "model/tf.math.negative_23/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 60,
+    "execution_cycles": 90579
+   },
+   {
+    "name": "model/tf.concat_37/.model/backbone/blocks.9/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_150/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 187,
+    "execution_cycles": 280272
+   },
+   {
+    "name": "model/tf.math.add_80/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29663
+   },
+   {
+    "name": "model/tf.concat_38/.model/backbone/blocks.9/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 70,
+    "execution_cycles": 104839
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_29/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 663,
+    "execution_cycles": 992744
+   },
+   {
+    "name": "model/tf.math.multiply_151/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_9/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6606,
+    "execution_cycles": 9892510
+   },
+   {
+    "name": "model/tf.linalg.matmul_56/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 353,
+    "execution_cycles": 528977
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_30/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_32/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_81/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 105,
+    "execution_cycles": 157505
+   },
+   {
+    "name": "model/tf.math.add_82/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 13,
+    "execution_cycles": 18810
+   },
+   {
+    "name": "model/tf.math.reduce_mean_62/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_31/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_63/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_63/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_31/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_152/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_153/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_154/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_32/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_64/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 421,
+    "execution_cycles": 630028
+   },
+   {
+    "name": "model/tf.math.add_83/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_9/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 350,
+    "execution_cycles": 524695
+   },
+   {
+    "name": "model/tf.math.add_84/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 302,
+    "execution_cycles": 452688
+   },
+   {
+    "name": "model/tf.math.add_85/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1088,
+    "execution_cycles": 1629384
+   },
+   {
+    "name": "model/tf.reshape_33/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.concat_39/.model/backbone/Concat_8",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_100/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 325,
+    "execution_cycles": 487024
+   },
+   {
+    "name": "model/tf.strided_slice_101/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 230,
+    "execution_cycles": 344310
+   },
+   {
+    "name": "model/tf.math.reduce_mean_84/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_42/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_85/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_85/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_42/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_203/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_204/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_205/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_43/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_86/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1534,
+    "execution_cycles": 2297108
+   },
+   {
+    "name": "model/tf.concat_55/.model/backbone/Concat_12",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_106/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 1747,
+    "execution_cycles": 2615835
+   },
+   {
+    "name": "model/tf.reshape_44/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_92/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_46/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_93/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_93/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_46/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_215/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_216/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_217/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_47/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_94/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1147,
+    "execution_cycles": 1718161
+   },
+   {
+    "name": "model/tf.reshape_48/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 204,
+    "execution_cycles": 306002
+   },
+   {
+    "name": "model/dynamic_conv2d_3/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 81,
+    "execution_cycles": 121508
+   },
+   {
+    "name": "model/tf.math.add_113/Add/y",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 41,
+    "execution_cycles": 61420
+   },
+   {
+    "name": "model/dynamic_conv2d_8/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 65,
+    "execution_cycles": 96801
+   },
+   {
+    "name": "model/tf.nn.relu_2/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 15169
+   },
+   {
+    "name": "model/tf.math.add_121/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 21,
+    "execution_cycles": 31669
+   },
+   {
+    "name": "model/tf.math.add_122/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 24,
+    "execution_cycles": 35277
+   },
+   {
+    "name": "model/tf.math.add_123/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 5,
+    "execution_cycles": 7276
+   },
+   {
+    "name": "model/tf.math.reduce_mean_64/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_32/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_65/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_65/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_32/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_155/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_156/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_157/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_33/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_66/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 420,
+    "execution_cycles": 629427
+   },
+   {
+    "name": "model/tf.math.add_86/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 489,
+    "execution_cycles": 732676
+   },
+   {
+    "name": "model/tf.reshape_35/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_31/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 507,
+    "execution_cycles": 759608
+   },
+   {
+    "name": "model/tf.unstack_30/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 113,
+    "execution_cycles": 168785
+   },
+   {
+    "name": "model/tf.math.reduce_mean_66/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_33/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_67/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_67/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_33/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_158/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_159/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_160/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_34/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_68/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 320,
+    "execution_cycles": 479811
+   },
+   {
+    "name": "model/tf.strided_slice_72/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_164/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 250,
+    "execution_cycles": 374105
+   },
+   {
+    "name": "model/tf.strided_slice_73/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_166/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 244,
+    "execution_cycles": 364898
+   },
+   {
+    "name": "model/tf.strided_slice_74/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_75/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 95473
+   },
+   {
+    "name": "model/tf.math.negative_24/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 84656
+   },
+   {
+    "name": "model/tf.concat_40/.model/backbone/blocks.10/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_165/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 286,
+    "execution_cycles": 428438
+   },
+   {
+    "name": "model/tf.math.add_87/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 35116
+   },
+   {
+    "name": "model/tf.strided_slice_76/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_77/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 68,
+    "execution_cycles": 102022
+   },
+   {
+    "name": "model/tf.math.negative_25/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 90645
+   },
+   {
+    "name": "model/tf.concat_41/.model/backbone/blocks.10/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_167/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 292,
+    "execution_cycles": 436896
+   },
+   {
+    "name": "model/tf.math.add_88/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 30596
+   },
+   {
+    "name": "model/tf.concat_42/.model/backbone/blocks.10/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_68/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_34/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_69/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_69/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_34/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_161/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_162/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_163/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_35/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_70/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 333,
+    "execution_cycles": 498259
+   },
+   {
+    "name": "model/tf.strided_slice_78/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_168/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 243,
+    "execution_cycles": 364234
+   },
+   {
+    "name": "model/tf.strided_slice_79/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_170/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 234,
+    "execution_cycles": 350350
+   },
+   {
+    "name": "model/tf.strided_slice_80/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_81/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 65,
+    "execution_cycles": 97794
+   },
+   {
+    "name": "model/tf.math.negative_26/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 87501
+   },
+   {
+    "name": "model/tf.concat_43/.model/backbone/blocks.10/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_169/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 288,
+    "execution_cycles": 431790
+   },
+   {
+    "name": "model/tf.math.add_89/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 34170
+   },
+   {
+    "name": "model/tf.strided_slice_82/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_83/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 95942
+   },
+   {
+    "name": "model/tf.math.negative_27/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 61,
+    "execution_cycles": 90833
+   },
+   {
+    "name": "model/tf.concat_44/.model/backbone/blocks.10/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_171/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 280,
+    "execution_cycles": 419352
+   },
+   {
+    "name": "model/tf.math.add_90/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29625
+   },
+   {
+    "name": "model/tf.concat_45/.model/backbone/blocks.10/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 72,
+    "execution_cycles": 107134
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_32/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 725,
+    "execution_cycles": 1085864
+   },
+   {
+    "name": "model/tf.math.multiply_172/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_10/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6564,
+    "execution_cycles": 9830184
+   },
+   {
+    "name": "model/tf.linalg.matmul_62/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 355,
+    "execution_cycles": 531111
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_33/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_36/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_91/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 107,
+    "execution_cycles": 160549
+   },
+   {
+    "name": "model/tf.math.add_92/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 16,
+    "execution_cycles": 24316
+   },
+   {
+    "name": "model/tf.math.reduce_mean_70/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_35/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_71/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_71/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_35/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_173/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_174/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_175/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_36/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_72/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 435,
+    "execution_cycles": 651168
+   },
+   {
+    "name": "model/tf.math.add_93/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_10/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 353,
+    "execution_cycles": 529004
+   },
+   {
+    "name": "model/tf.math.add_94/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 304,
+    "execution_cycles": 455560
+   },
+   {
+    "name": "model/tf.math.add_95/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1151,
+    "execution_cycles": 1723845
+   },
+   {
+    "name": "model/tf.reshape_37/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_72/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_36/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_73/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_73/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_36/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_176/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_177/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_178/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_37/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_74/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 427,
+    "execution_cycles": 640049
+   },
+   {
+    "name": "model/tf.math.add_96/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 495,
+    "execution_cycles": 741121
+   },
+   {
+    "name": "model/tf.reshape_39/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_34/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 518,
+    "execution_cycles": 775413
+   },
+   {
+    "name": "model/tf.unstack_33/unstack",
+    "type": "UNPACK",
+    "compute_unit": "NPU",
+    "execution_time": 119,
+    "execution_cycles": 177991
+   },
+   {
+    "name": "model/tf.math.reduce_mean_74/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_37/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_75/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_75/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_37/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_179/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_180/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_181/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_38/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_76/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 323,
+    "execution_cycles": 484411
+   },
+   {
+    "name": "model/tf.strided_slice_84/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_185/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 161,
+    "execution_cycles": 241152
+   },
+   {
+    "name": "model/tf.strided_slice_85/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_187/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 157,
+    "execution_cycles": 234918
+   },
+   {
+    "name": "model/tf.strided_slice_86/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_87/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 69,
+    "execution_cycles": 102973
+   },
+   {
+    "name": "model/tf.math.negative_28/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 58,
+    "execution_cycles": 87013
+   },
+   {
+    "name": "model/tf.concat_46/.model/backbone/blocks.11/attn/Concat_1",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_186/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 216,
+    "execution_cycles": 323531
+   },
+   {
+    "name": "model/tf.math.add_97/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 17,
+    "execution_cycles": 25142
+   },
+   {
+    "name": "model/tf.strided_slice_88/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_89/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 93890
+   },
+   {
+    "name": "model/tf.math.negative_29/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 59,
+    "execution_cycles": 87939
+   },
+   {
+    "name": "model/tf.concat_47/.model/backbone/blocks.11/attn/Concat_2",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_188/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 188,
+    "execution_cycles": 280923
+   },
+   {
+    "name": "model/tf.math.add_98/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 17,
+    "execution_cycles": 25657
+   },
+   {
+    "name": "model/tf.concat_48/.model/backbone/blocks.11/attn/Concat_3",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_76/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_38/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_77/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_77/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_38/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_182/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_183/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_184/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_39/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_78/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 320,
+    "execution_cycles": 478906
+   },
+   {
+    "name": "model/tf.strided_slice_90/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_189/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 150,
+    "execution_cycles": 223906
+   },
+   {
+    "name": "model/tf.strided_slice_91/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_191/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 148,
+    "execution_cycles": 222129
+   },
+   {
+    "name": "model/tf.strided_slice_92/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_93/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 96076
+   },
+   {
+    "name": "model/tf.math.negative_30/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 57,
+    "execution_cycles": 85478
+   },
+   {
+    "name": "model/tf.concat_49/.model/backbone/blocks.11/attn/Concat_5",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_190/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 192,
+    "execution_cycles": 287777
+   },
+   {
+    "name": "model/tf.math.add_99/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 23,
+    "execution_cycles": 34783
+   },
+   {
+    "name": "model/tf.strided_slice_94/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_95/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 94063
+   },
+   {
+    "name": "model/tf.math.negative_31/Neg",
+    "type": "NEG",
+    "compute_unit": "NPU",
+    "execution_time": 60,
+    "execution_cycles": 89811
+   },
+   {
+    "name": "model/tf.concat_50/.model/backbone/blocks.11/attn/Concat_6",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_192/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 189,
+    "execution_cycles": 283418
+   },
+   {
+    "name": "model/tf.math.add_100/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 20,
+    "execution_cycles": 29665
+   },
+   {
+    "name": "model/tf.concat_51/.model/backbone/blocks.11/attn/Concat_7",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 71,
+    "execution_cycles": 105955
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_35/transpose",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 658,
+    "execution_cycles": 985108
+   },
+   {
+    "name": "model/tf.math.multiply_193/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.softmax_11/Softmax",
+    "type": "SOFTMAX",
+    "compute_unit": "NPU",
+    "execution_time": 6569,
+    "execution_cycles": 9838267
+   },
+   {
+    "name": "model/tf.linalg.matmul_68/MatMul",
+    "type": "BATCH_MATMUL",
+    "compute_unit": "NPU",
+    "execution_time": 349,
+    "execution_cycles": 522164
+   },
+   {
+    "name": "model/tf.compat.v1.transpose_36/transpose",
+    "type": "TRANSPOSE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.reshape_40/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.add_101/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 104,
+    "execution_cycles": 156061
+   },
+   {
+    "name": "model/tf.math.add_102/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 15503
+   },
+   {
+    "name": "model/tf.math.reduce_mean_78/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_39/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_79/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_79/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_39/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_194/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_195/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_196/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_40/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_80/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 420,
+    "execution_cycles": 629526
+   },
+   {
+    "name": "model/tf.math.add_103/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.nn.gelu_11/Gelu/Erfc",
+    "type": "GELU",
+    "compute_unit": "NPU",
+    "execution_time": 348,
+    "execution_cycles": 520832
+   },
+   {
+    "name": "model/tf.math.add_104/Add",
+    "type": "FULLY_CONNECTED",
+    "compute_unit": "NPU",
+    "execution_time": 282,
+    "execution_cycles": 422168
+   },
+   {
+    "name": "model/tf.math.add_105/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1224,
+    "execution_cycles": 1833738
+   },
+   {
+    "name": "model/tf.reshape_41/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.concat_52/.model/backbone/Concat_9",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_102/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 337,
+    "execution_cycles": 504488
+   },
+   {
+    "name": "model/tf.strided_slice_103/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 212,
+    "execution_cycles": 316856
+   },
+   {
+    "name": "model/tf.math.reduce_mean_86/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_43/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_87/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_87/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_43/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_206/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_207/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_208/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_44/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_88/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1570,
+    "execution_cycles": 2351054
+   },
+   {
+    "name": "model/tf.concat_56/.model/backbone/Concat_13",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_107/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 1782,
+    "execution_cycles": 2668976
+   },
+   {
+    "name": "model/tf.reshape_45/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_94/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_47/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_95/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_95/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_47/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_218/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_219/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_220/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_48/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_96/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1153,
+    "execution_cycles": 1727266
+   },
+   {
+    "name": "model/tf.reshape_49/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 279,
+    "execution_cycles": 418152
+   },
+   {
+    "name": "model/dynamic_conv2d_4/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 181,
+    "execution_cycles": 271557
+   },
+   {
+    "name": "model/tf.math.add_115/Add/y",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 68,
+    "execution_cycles": 101678
+   },
+   {
+    "name": "model/tf.math.add_116/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 370,
+    "execution_cycles": 554434
+   },
+   {
+    "name": "model/dynamic_conv2d_9/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 39,
+    "execution_cycles": 58743
+   },
+   {
+    "name": "model/tf.nn.relu/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 8,
+    "execution_cycles": 11340
+   },
+   {
+    "name": "model/tf.math.add_117/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 7,
+    "execution_cycles": 10061
+   },
+   {
+    "name": "model/tf.math.add_118/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 14847
+   },
+   {
+    "name": "model/tf.math.add_119/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 2,
+    "execution_cycles": 3200
+   },
+   {
+    "name": "model/tf.strided_slice_96/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 336,
+    "execution_cycles": 503528
+   },
+   {
+    "name": "model/tf.strided_slice_97/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 223,
+    "execution_cycles": 334262
+   },
+   {
+    "name": "model/tf.math.reduce_mean_80/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_40/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_81/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_81/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_40/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_197/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_198/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_199/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_41/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_82/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1535,
+    "execution_cycles": 2299381
+   },
+   {
+    "name": "model/tf.concat_53/.model/backbone/Concat_10",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_104/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 1749,
+    "execution_cycles": 2619302
+   },
+   {
+    "name": "model/tf.reshape_42/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_88/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_44/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_89/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_89/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_44/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_209/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_210/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_211/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_45/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_90/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1142,
+    "execution_cycles": 1710109
+   },
+   {
+    "name": "model/tf.reshape_46/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 267,
+    "execution_cycles": 400602
+   },
+   {
+    "name": "model/dynamic_conv2d_1/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 30,
+    "execution_cycles": 44703
+   },
+   {
+    "name": "model/tf.math.add_107/Add/y",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 33,
+    "execution_cycles": 48989
+   },
+   {
+    "name": "model/tf.math.add_108/Add/y",
+    "type": "TRANSPOSE_CONV",
+    "compute_unit": "NPU",
+    "execution_time": 416,
+    "execution_cycles": 623480
+   },
+   {
+    "name": "model/dynamic_conv2d_6/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 328,
+    "execution_cycles": 491792
+   },
+   {
+    "name": "model/tf.nn.relu_10/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 69,
+    "execution_cycles": 103559
+   },
+   {
+    "name": "model/tf.math.add_137/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 271,
+    "execution_cycles": 406398
+   },
+   {
+    "name": "model/tf.math.add_138/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 271,
+    "execution_cycles": 406466
+   },
+   {
+    "name": "model/tf.math.add_139/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 27,
+    "execution_cycles": 40961
+   },
+   {
+    "name": "model/tf.strided_slice_98/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 353,
+    "execution_cycles": 527972
+   },
+   {
+    "name": "model/tf.strided_slice_99/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 218,
+    "execution_cycles": 327185
+   },
+   {
+    "name": "model/tf.math.reduce_mean_82/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_41/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_83/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_83/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_41/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_200/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_201/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_202/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_42/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_84/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1509,
+    "execution_cycles": 2259479
+   },
+   {
+    "name": "model/tf.concat_54/.model/backbone/Concat_11",
+    "type": "CONCATENATION",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.strided_slice_105/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 1773,
+    "execution_cycles": 2654981
+   },
+   {
+    "name": "model/tf.reshape_43/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_90/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.squared_difference_45/SquaredDifference",
+    "type": "SQUARED_DIFFERENCE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.reduce_mean_91/Mean",
+    "type": "MEAN",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_91/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.rsqrt_45/Rsqrt",
+    "type": "RSQRT",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_212/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_213/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.multiply_214/Mul",
+    "type": "MUL",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.subtract_46/Sub",
+    "type": "SUB",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.__operators__.add_92/AddV2",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 1127,
+    "execution_cycles": 1687720
+   },
+   {
+    "name": "model/tf.reshape_47/Reshape",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 176,
+    "execution_cycles": 263650
+   },
+   {
+    "name": "model/dynamic_conv2d_2/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 41,
+    "execution_cycles": 61504
+   },
+   {
+    "name": "model/tf.math.add_110/Add/y",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 28,
+    "execution_cycles": 41329
+   },
+   {
+    "name": "model/tf.math.add_111/Add/y",
+    "type": "TRANSPOSE_CONV",
+    "compute_unit": "NPU",
+    "execution_time": 51,
+    "execution_cycles": 76951
+   },
+   {
+    "name": "model/dynamic_conv2d_7/DynamicConv2D",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 113,
+    "execution_cycles": 169553
+   },
+   {
+    "name": "model/tf.nn.relu_6/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 19,
+    "execution_cycles": 28909
+   },
+   {
+    "name": "model/tf.math.add_129/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 75,
+    "execution_cycles": 112694
+   },
+   {
+    "name": "model/tf.math.add_130/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 79,
+    "execution_cycles": 117632
+   },
+   {
+    "name": "model/tf.math.add_131/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 10,
+    "execution_cycles": 15433
+   },
+   {
+    "name": "model/tf_lite_resize2d/.model/head/refinenet4/Resize",
+    "type": "RESIZE_BILINEAR",
+    "compute_unit": "NPU",
+    "execution_time": 56,
+    "execution_cycles": 83414
+   },
+   {
+    "name": "model/tf.math.add_120/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 5,
+    "execution_cycles": 7552
+   },
+   {
+    "name": "model/tf.math.add_124/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 4,
+    "execution_cycles": 5416
+   },
+   {
+    "name": "model/tf.nn.relu_4/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 12,
+    "execution_cycles": 18165
+   },
+   {
+    "name": "model/tf.math.add_125/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 24,
+    "execution_cycles": 36193
+   },
+   {
+    "name": "model/tf.math.add_126/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 21,
+    "execution_cycles": 31041
+   },
+   {
+    "name": "model/tf.math.add_127/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 4,
+    "execution_cycles": 6585
+   },
+   {
+    "name": "model/tf_lite_resize2d_1/.model/head/refinenet3/Resize",
+    "type": "RESIZE_BILINEAR",
+    "compute_unit": "NPU",
+    "execution_time": 344,
+    "execution_cycles": 514529
+   },
+   {
+    "name": "model/tf.math.add_128/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 11,
+    "execution_cycles": 16148
+   },
+   {
+    "name": "model/tf.math.add_132/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 8,
+    "execution_cycles": 11539
+   },
+   {
+    "name": "model/tf.nn.relu_8/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 21,
+    "execution_cycles": 31787
+   },
+   {
+    "name": "model/tf.math.add_133/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 77,
+    "execution_cycles": 114758
+   },
+   {
+    "name": "model/tf.math.add_134/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 77,
+    "execution_cycles": 115764
+   },
+   {
+    "name": "model/tf.math.add_135/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 9,
+    "execution_cycles": 13740
+   },
+   {
+    "name": "model/tf_lite_resize2d_2/.model/head/refinenet2/Resize",
+    "type": "RESIZE_BILINEAR",
+    "compute_unit": "NPU",
+    "execution_time": 1156,
+    "execution_cycles": 1730674
+   },
+   {
+    "name": "model/tf.math.add_136/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 64,
+    "execution_cycles": 95467
+   },
+   {
+    "name": "model/tf.math.add_140/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 25,
+    "execution_cycles": 37871
+   },
+   {
+    "name": "model/tf.nn.relu_12/Relu",
+    "type": "RELU",
+    "compute_unit": "NPU",
+    "execution_time": 63,
+    "execution_cycles": 93821
+   },
+   {
+    "name": "model/tf.math.add_141/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 268,
+    "execution_cycles": 402064
+   },
+   {
+    "name": "model/tf.math.add_142/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 295,
+    "execution_cycles": 442280
+   },
+   {
+    "name": "model/tf.math.add_143/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 28,
+    "execution_cycles": 41621
+   },
+   {
+    "name": "model/tf_lite_resize2d_3/.model/head/refinenet1/Resize",
+    "type": "RESIZE_BILINEAR",
+    "compute_unit": "NPU",
+    "execution_time": 5210,
+    "execution_cycles": 7802646
+   },
+   {
+    "name": "model/tf.math.add_144/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 125,
+    "execution_cycles": 187582
+   },
+   {
+    "name": "model/tf.math.add_145/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 603,
+    "execution_cycles": 903472
+   },
+   {
+    "name": "model/tf_lite_resize2d_4/.model/head/Resize",
+    "type": "RESIZE_BILINEAR",
+    "compute_unit": "NPU",
+    "execution_time": 7222,
+    "execution_cycles": 10815501
+   },
+   {
+    "name": "model/tf.math.add_146/Add",
+    "type": "ADD",
+    "compute_unit": "NPU",
+    "execution_time": 598,
+    "execution_cycles": 894934
+   },
+   {
+    "name": "model/tf.math.add_147/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 820,
+    "execution_cycles": 1228288
+   },
+   {
+    "name": "model/tf.math.add_148/Add/y",
+    "type": "CONV_2D",
+    "compute_unit": "NPU",
+    "execution_time": 106,
+    "execution_cycles": 158574
+   },
+   {
+    "name": "model/tf.strided_slice_108/StridedSlice",
+    "type": "STRIDED_SLICE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   },
+   {
+    "name": "model/tf.math.exp/Exp",
+    "type": "EXP",
+    "compute_unit": "NPU",
+    "execution_time": 10402,
+    "execution_cycles": 15577905
+   },
+   {
+    "name": "output_0",
+    "type": "RESHAPE",
+    "compute_unit": "NPU",
+    "execution_time": 0,
+    "execution_cycles": 0
+   }
+  ]
+ }
+}

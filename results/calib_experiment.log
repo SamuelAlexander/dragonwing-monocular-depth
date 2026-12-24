@@ -1,0 +1,16 @@
+# ./venv/bin/python scripts/calib_experiment.py   (2026-12-24T03:39:42+00:00, IQ-9075 NPU)
+
+
+
+
+
+
+Quantization damage: how far w8a8 drifts from the same model in float
+
+scene             brightness    NYU-only     mixed    change
+------------------------------------------------------------
+night-market           46/255      0.1901    0.2334    -22.7%
+market-crowd          141/255      0.0539    0.0296     45.2%
+room-desk             147/255      0.0760    0.0408     46.3%
+
+'change' is how much the mixed calibration reduced the damage.

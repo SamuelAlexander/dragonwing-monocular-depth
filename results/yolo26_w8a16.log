@@ -1,0 +1,5 @@
+# ./venv/bin/python scripts/aihub_onnx.py --onnx models/yolo26n-depth_576x768.onnx --precision w8a16 --output-dir models/w8a16check   (2026-12-10T13:14+07:00)
+# The quantize job succeeds; the TFLite compile of its output fails. Status read back from AI Hub:
+quantize jp3d6ldxg: State.SUCCESS   (w8a16: weights INT8, activations UINT16)
+compile  jp0w68n25: State.FAILED
+  When targeting TF-Lite, QuantizeLinear layer 'QcQuantizeOp_images_q' cannot have output dtype 'uint16'.

@@ -1,0 +1,11 @@
+# board environment, 2026-12-10T05:34:44+00:00
+kernel 6.8.0-1089-qcom
+os Ubuntu 24.04.4 LTS
+libqnn1 2.46.0-0ubuntu1~bpo24.04.1
+qairt-dsp-binaries 2.46.0-0ubuntu1~bpo24.04.1
+qairt-libs 2.46.0-0ubuntu1~bpo24.04.1
+Name: ai-edge-litert	Version: 2.1.6
+Name: opencv-python	Version: 5.0.0.93
+Name: numpy	Version: 2.5.1
+Python 3.12.3
+-rw-r--r-- 1 root root 988208 Jun  1  2026 /usr/lib/libQnnTFLiteDelegate.so

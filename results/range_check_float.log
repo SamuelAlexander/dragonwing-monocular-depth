@@ -1,0 +1,43 @@
+# ./venv/bin/python scripts/range_check.py --backend htp --models models/yolo26n-depth_576x768_float.tflite models/yolo26m-depth_576x768_float.tflite models/da3_518x518_w8a8.tflite   (2026-12-24T03:42:09+00:00, IQ-9075)
+# The delegate's DDR spill/fill summaries print as each model loads, in the order of the table at the end.
+
+====== DDR bandwidth summary ======
+spill_bytes=10807296
+fill_bytes=10807296
+write_total_bytes=39118848
+read_total_bytes=30494720
+
+
+====== DDR bandwidth summary ======
+spill_bytes=84858880
+fill_bytes=104159232
+write_total_bytes=113170432
+read_total_bytes=191539200
+
+
+====== DDR bandwidth summary ======
+spill_bytes=250124288
+fill_bytes=253450240
+write_total_bytes=260664832
+read_total_bytes=303024128
+
+model                                  room-empty-static          market-crowd   road-traffic-lights
+                                     far value  % pinned   far value  % pinned   far value  % pinned
+----------------------------------------------------------------------------------------------------
+yolo26n-depth_576x768_float               5.19      0.2%       23.19      0.0%       47.97      0.0%
+yolo26m-depth_576x768_float               4.50      0.1%       15.89      0.0%       44.75      0.0%
+da3_518x518_w8a8                          1.42      0.9%        2.29      0.0%        1.44      1.0%
+
+'far value' is the model's own extreme output, in whatever units it emits.
+'% pinned' is the share of the frame within 0.5% of it.
+
+The two families pin for different reasons, and the difference matters more than
+the percentage does:
+
+  Depth Anything emits inverse depth, so its far extreme is 0, which is the
+  honest representation of "past my range". It stops telling far things apart
+  while the near and mid field keep full gradient.
+
+  YOLO26-depth emits meters, so its far extreme is a specific finite distance.
+  Outdoors that distance is mid-field, so everything beyond it collapses onto
+  one wrong number rather than onto infinity.

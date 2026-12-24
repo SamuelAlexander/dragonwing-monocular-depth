@@ -1,0 +1,8 @@
+# for m in yolo26m-depth_576x768 yolo26n-depth_576x768; do
+#   ./venv/bin/python scripts/aihub_onnx.py --onnx models/$m.onnx --precision w8a8 \
+#       --calib test-data/calib-mixed --output-dir models/mixedcalib; done      (2026-12-10, Asia/Jakarta)
+# test-data/calib-mixed: 12 NYU frames + 8 night-market frames + 4 daylight street frames
+# Job ids and states read back from AI Hub; device Dragonwing IQ-9075 EVK.
+yolo26m-depth_576x768 w8a8   quantize jpylmkz75 SUCCESS   compile jg9rd74wg SUCCESS   profile jp8n1d3kp SUCCESS (7.98 ms, 415 of 415 layers on NPU)
+yolo26n-depth_576x768 w8a8   quantize j56xw9xv5 SUCCESS   compile jpylmk9r5 SUCCESS   profile jgk18wzop not waited for (queued)
+# Output ceilings of the two files: results/output_range.log
