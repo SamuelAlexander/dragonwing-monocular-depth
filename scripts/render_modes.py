@@ -24,8 +24,8 @@ FONT = cv2.FONT_HERSHEY_SIMPLEX
 
 BLURBS = {
     "heatmap": "every pixel, continuous",
-    "slicer": "one thin plane, the strictest test",
-    "flood": "everything below one threshold",
+    "slicer": "a thin plane, the strictest test",
+    "flood": "everything farther than a set level",
     "sonar": "left/right occupancy, driven to audio",
 }
 

@@ -92,7 +92,7 @@ CLIPS = [
     ]),
     ("pipeline.mp4", 0.0, 8.0, [
         (0.0, "How it works",
-         "Camera frame, NPU output, a percentile stretch, then a slice at one distance. "
+         "Camera frame, NPU output, a percentile stretch, then a slice swept from near to far. "
          "The blue outline is ground truth."),
     ]),
     ("demo-modes.mp4", 0.0, 7.0, [
@@ -229,7 +229,7 @@ class Frames:
 
     def cost(self, d, t):
         oy = (self.H - self.px(1250)) / 2 if self.portrait else 0
-        self.title(d, "What each one costs on the NPU", ease(t / FADE), oy)
+        self.title(d, "What each model costs on the NPU", ease(t / FADE), oy)
         rows = [(f"{R.pretty(s)[0]} {R.pretty(s)[1]}", R.invoke_ms(s)) for s in
                 ("yolo26n-depth_576x768_w8a8", "yolo26m-depth_576x768_w8a8", "dav2s_518x392_w8a8",
                  "dav2s_518x392_float", "da3_518x518_float")]

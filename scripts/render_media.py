@@ -426,7 +426,7 @@ def render_explainer(fps: int = 30, seconds: float = 8.0) -> None:
 
 
 def render_diagram_assets() -> None:
-    """The how-it-works diagram's "One frame" photos (images/src/how-it-works*.html): the
+    """The how-it-works diagram's "Time per frame" photos (images/src/how-it-works*.html): the
     explainer's camera frame and its nearness map, unmarked (the diagram carries the mark).
     scripts/render_diagram.sh renders the diagrams themselves."""
     rgb, raw, near, _, _ = explainer_data()
@@ -449,7 +449,7 @@ FAILURES = [
      "Drift from its own float version: 0.190 here against 0.054 in daylight. YOLO26m drifts 0.047",
      [(None, ""), ("dav2s_518x392_w8a8", "fails"), ("yolo26m-depth_576x768_w8a8", "holds")]),
     ("market-crowd", 30, "Near things go flat: the w8a8 ceiling",
-     "Quantized Depth Anything V2 never outputs more than 4.802, so the nearest head is one flat color",
+     "Quantized Depth Anything V2 never outputs more than 4.802, so the nearest head is a flat color",
      [(None, ""), ("dav2s_518x392_float", "float"), ("dav2s_518x392_w8a8", "w8a8")]),
 ]
 
@@ -609,7 +609,7 @@ def modes_frame(frame: np.ndarray, near_u8: np.ndarray, t: float, modes: dict) -
     img = Image.new("RGB", (HW, HH), T.BG)
     d = ImageDraw.Draw(img)
     tw, th = (HW - GAP) // 2, (HH - GAP) // 2
-    blurbs = {"heatmap": ("Heatmap", "every pixel"), "slicer": ("Slicer", "one thin plane, swept near to far"),
+    blurbs = {"heatmap": ("Heatmap", "every pixel"), "slicer": ("Slicer", "a thin plane, swept near to far"),
               "flood": ("Flood", "everything farther than a rising level"),
               "sonar": ("Sonar", "left and right occupancy, played as audio")}
     for i, name in enumerate(("heatmap", "slicer", "flood", "sonar")):

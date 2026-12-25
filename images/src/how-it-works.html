@@ -91,7 +91,7 @@
 </head>
 <body><div class="frame">
   <h1>From weights to depth <span class="key">on the NPU</span></h1>
-  <p class="lede">How a depth model gets onto the Dragonwing IQ-9075, and what one frame costs there</p>
+  <p class="lede">How a depth model gets onto the Dragonwing IQ-9075, and what a frame costs there</p>
 
   <div class="zone" style="left:64px; top:212px; width:286px; height:380px"><h2>Your computer</h2><p>two sources</p></div>
   <div class="card tall src" id="zoo" style="left:84px; top:300px; width:246px"><div class="name">The zoo</div>
@@ -103,16 +103,16 @@
   <div class="card tall" id="quant" style="left:415px; top:300px; width:240px"><div class="name">Quantize</div>
     <div class="what">To w8a8, calibrated on frames you choose. Float skips this step</div><span class="chip">Cloud</span></div>
   <div class="card tall" id="compile" style="left:683px; top:300px; width:240px"><div class="name">Compile</div>
-    <div class="what">To one .tflite file for the IQ-9075. A profile job times it on a hosted IQ-9075</div><span class="chip">Cloud</span></div>
+    <div class="what">To a .tflite file for the IQ-9075. A profile job times it on a hosted IQ-9075</div><span class="chip">Cloud</span></div>
 
   <div class="zone" style="left:988px; top:212px; width:548px; height:380px"><h2>Dragonwing IQ-9075</h2><p>LiteRT and the QNN delegate</p></div>
   <div class="card tall mine" id="verify" style="left:1008px; top:300px; width:240px"><span class="tag">Your code</span><div class="name">verify_npu.py</div>
     <div class="what">NPU against CPU, frame by frame</div>
     <div class="rule"><span class="model">V2-S float</span><br><span class="ok">MATCH</span><br><span class="model">YOLO26n w8a8</span><br><span class="warn">DIVERGENT</span></div><span class="chip">CPU, NPU</span></div>
   <div class="card tall" id="run" style="left:1276px; top:300px; width:240px"><div class="name">Run</div>
-    <div class="what">One delegate argument puts the model on the NPU: backend htp</div><span class="chip">NPU</span></div>
+    <div class="what">A delegate argument puts the model on the NPU: backend htp</div><span class="chip">NPU</span></div>
 
-  <div class="zone" style="left:64px; top:632px; width:1472px; height:444px"><h2>One frame</h2><p>Depth Anything V2-S, w8a8, 518 x 392</p></div>
+  <div class="zone" style="left:64px; top:632px; width:1472px; height:444px"><h2>Time per frame</h2><p>Depth Anything V2-S, w8a8, 518 x 392</p></div>
   <img class="photo" id="frame" src="assets/frame.jpg" alt="" style="left:84px; top:728px; width:378px; height:252px">
   <div class="cap" style="left:84px; top:1000px">The camera frame</div>
   <div class="num" id="ms" style="left:596px; top:796px; font-size:110px">41.9 ms</div>

@@ -1,4 +1,4 @@
-# Monocular depth: four models side by side on one NPU
+# Monocular depth: four models side by side on the NPU
 
 Depth Anything V2 and V3 and YOLO26-depth, float and quantized, run on the same footage: from 7.5 to 107.3 FPS, and where each one breaks.
 
@@ -14,7 +14,7 @@ Depth Anything V2 and V3 and YOLO26-depth, float and quantized, run on the same 
 
 An ordinary camera can now give you a distance for every pixel, with no stereo pair, projector or time-of-flight sensor, and four current models will do it on the Dragonwing IQ-9075's NPU. On real footage they behave very differently. Quantized, one smears a night market into fog and two go blind past about ten meters outdoors, and the newer Depth Anything, V3, is the slowest and loses the most rank correlation to quantization. This guide runs all four on the same NPU over the same footage, scores them against ground truth, and shows you every output, so you can choose by looking.
 
-## What happens to one frame
+## What happens to a frame
 
 ![Four numbered panels on one NYU Depth V2 frame of a shelf and a corridor: 1 the camera frame, 2 the raw NPU output of Depth Anything V2-S w8a8 in gray, 3 the same map stretched to nearness in the inferno colormap with a marker on a color bar, 4 a thin slice of nearness lit, sweeping from near to far, with the ground truth for the same slice outlined in blue](images/pipeline.gif)
 
@@ -117,7 +117,7 @@ Quantization is worth very different amounts depending on the architecture: 3.5x
 
 Two paths reach the same place. Which one you take depends on whether the model is in Qualcomm's zoo.
 
-![How it works, in panels of one card per step with where it runs. Your computer, two sources: Depth Anything V2 or V3 from the zoo, which AI Hub turns into ONNX, and YOLO26-depth from Ultralytics, repaired by fix_onnx.py. Qualcomm AI Hub, in the cloud: Quantize to w8a8, calibrated on frames you choose, which a float model skips, then Compile to one .tflite file for the IQ-9075, which a profile job times on a hosted IQ-9075. On the Dragonwing IQ-9075, LiteRT and the QNN delegate: verify_npu.py, tagged as your code, checks the NPU against the CPU frame by frame, its verdict for each model it was run on in color, Depth Anything V2-S float: MATCH in green and YOLO26n-depth w8a8: DIVERGENT in amber; then Run, where one delegate argument, backend htp, puts the model on the NPU. Below, one frame of Depth Anything V2-S w8a8 at 518 x 392: a shelf and corridor from NYU Depth V2, 41.9 ms on the NPU, 23.9 frames a second, and its nearness map, bright is near](images/how-it-works.png)
+![How it works, in panels of one card per step with where it runs. Your computer, two sources: Depth Anything V2 or V3 from the zoo, which AI Hub turns into ONNX, and YOLO26-depth from Ultralytics, repaired by fix_onnx.py. Qualcomm AI Hub, in the cloud: Quantize to w8a8, calibrated on frames you choose, which a float model skips, then Compile to a .tflite file for the IQ-9075, which a profile job times on a hosted IQ-9075. On the Dragonwing IQ-9075, LiteRT and the QNN delegate: verify_npu.py, tagged as your code, checks the NPU against the CPU frame by frame, its verdict for each model it was run on in color, Depth Anything V2-S float: MATCH in green and YOLO26n-depth w8a8: DIVERGENT in amber; then Run, where a delegate argument, backend htp, puts the model on the NPU. Below, time per frame for Depth Anything V2-S w8a8 at 518 x 392: a shelf and corridor from NYU Depth V2, 41.9 ms on the NPU, 23.9 frames a second, and its nearness map, bright is near](images/how-it-works.png)
 
 On a phone: [the same diagram for a narrow screen](images/how-it-works-phone.png).
 
@@ -413,7 +413,7 @@ The file is still missing from 0.68.0.
 
 There is no winner here, which is the useful part. Three of these are the right answer to different questions, and every one of them breaks somewhere:
 
-![Three rows of failure cases from the board. A road: YOLO26m-depth w8a8 flattens past about 10 m while Depth Anything V2-S w8a8 keeps its gradient. A night market: Depth Anything V2-S w8a8 smears while YOLO26m-depth w8a8 holds. A market crowd: the nearest head is one flat color in Depth Anything V2-S w8a8 where the float model keeps its shape](images/failures.png)
+![Three rows of failure cases from the board. A road: YOLO26m-depth w8a8 flattens past about 10 m while Depth Anything V2-S w8a8 keeps its gradient. A night market: Depth Anything V2-S w8a8 smears while YOLO26m-depth w8a8 holds. A market crowd: the nearest head is a flat color in Depth Anything V2-S w8a8 where the float model keeps its shape](images/failures.png)
 
 **Depth Anything V2-S** resolves fine structure better than anything else tested, by a wide margin on the slicer column (32.9% float, 21.7% quantized, against 16.2% for the best YOLO26). It is the steadiest model in float, it degrades gracefully outdoors, and it is Apache-2.0. Against that: it is the slowest of the practical options, its quantized form has the 4.802 ceiling that flattens near content, and its quantized form is the one that fell apart on the night clip.
 
@@ -441,11 +441,11 @@ scripts/
 ├── dump_nearness.py      record every model's output on a clip, for rendering elsewhere
 ├── board_media.sh        the recordings every figure in this guide is drawn from
 ├── render_media.py       hero, pipeline, scenes, failures, chart and modes clip
-├── render_modes.py       one frame through all four modes, tiled
+├── render_modes.py       a frame through all four modes, tiled
 ├── render_diagram.sh     the how-it-works diagram, from images/src/
 ├── render_video.py       the guide's video, from those clips
 ├── brand_*.py            fonts, colors and the corner mark on the figures
-├── bench.py              timed benchmark, one config per run
+├── bench.py              timed benchmark for a given config
 ├── bench_all.sh          the whole benchmark, governor pinned and restored
 ├── bench_median.py       the middle run of each config, for the tables
 ├── verify_npu.py         prove the NPU agrees with the CPU
